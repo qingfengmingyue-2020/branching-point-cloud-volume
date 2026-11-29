@@ -1,0 +1,61 @@
+{
+  "all_passed": true,
+  "models": [
+    {
+      "name": "圆柱",
+      "exact_xyz_rgb_source_subset": true,
+      "original_point_order_preserved": true,
+      "sidewall_source_points_preserved": true,
+      "cap_interior_absent": true,
+      "source_geometry_scale_unchanged": true,
+      "observed_bounds_change_below_nominal_voxel": true,
+      "finite": true,
+      "duplicates": 0,
+      "single_color": true,
+      "open3d_readback_exact": true,
+      "source_files_unchanged": true
+    },
+    {
+      "name": "圆锥",
+      "exact_xyz_rgb_source_subset": true,
+      "original_point_order_preserved": true,
+      "sidewall_source_points_preserved": true,
+      "cap_interior_absent": true,
+      "source_geometry_scale_unchanged": true,
+      "observed_bounds_change_below_nominal_voxel": true,
+      "finite": true,
+      "duplicates": 0,
+      "single_color": true,
+      "open3d_readback_exact": true,
+      "source_files_unchanged": true
+    },
+    {
+      "name": "弯管",
+      "exact_xyz_rgb_source_subset": true,
+      "original_point_order_preserved": true,
+      "sidewall_source_points_preserved": true,
+      "cap_interior_absent": true,
+      "source_geometry_scale_unchanged": true,
+      "observed_bounds_change_below_nominal_voxel": true,
+      "finite": true,
+      "duplicates": 0,
+      "single_color": true,
+      "open3d_readback_exact": true,
+      "source_files_unchanged": true
+    },
+    {
+      "name": "单叶双曲面体",
+      "exact_xyz_rgb_source_subset": true,
+      "original_point_order_preserved": true,
+      "sidewall_source_points_preserved": true,
+      "cap_interior_absent": true,
+      "source_geometry_scale_unchanged": true,
+      "observed_bounds_change_below_nominal_voxel": true,
+      "finite": true,
+      "duplicates": 0,
+      "single_color": true,
+      "open3d_readback_exact": true,
+      "source_files_unchanged": true
+    }
+  ]
+}

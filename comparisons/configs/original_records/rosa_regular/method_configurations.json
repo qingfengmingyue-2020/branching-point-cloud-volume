@@ -1,0 +1,41 @@
+{
+  "volume_program": {
+    "path": "G:\\deepseek做多分支点云体积计算\\program_v5_closure.py",
+    "sha256": "eb3ab4bdf675cd5874fe04381477be4ff9eb60810bbfc7eea1d3dfb76e09e470"
+  },
+  "shared_volume_parameters": {
+    "THICKNESS": 0.02,
+    "D_SHORT": 0.005,
+    "TOP_BAND_WIDTH": 0.01,
+    "AREA_METHOD": "component_radial_fit",
+    "GUARD_OPEN_COMPONENTS": true,
+    "ENABLE_SURFACE_CLOSURE_GATE": false
+  },
+  "rosa": {
+    "repo": "https://github.com/taiya/rosa",
+    "commit": "48d8283c2e217f741eee3b9894e2512d90d4a817",
+    "input": "NOFF with normals",
+    "downsample": "voxel 0.05 m, capped at 3500 points",
+    "radius_mah": 0.1,
+    "th_mah": 0.01,
+    "numiter_drosa": 10,
+    "numiter_dcrosa": 2,
+    "delta": 0.03,
+    "k_kNN": 6,
+    "sample_radius": 0.1,
+    "alpha_recenter": 0.5,
+    "downstream": "curve graph -> branch paths -> nearest-branch original-point labels; <6-point branch merged"
+  },
+  "l1_medial": {
+    "repo": "https://github.com/jlowenz/cloudtools",
+    "commit": "6a6c78e93f23000146b2072aaf0a50aa2c4a8bd6",
+    "status": "build_blocked",
+    "missing": [
+      "catkin/ROS",
+      "Qt4",
+      "ANN",
+      "VCGLib"
+    ],
+    "cmake_failure": "find_package(catkin) failed"
+  }
+}

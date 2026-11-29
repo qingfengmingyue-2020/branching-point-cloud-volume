@@ -1,0 +1,375 @@
+{
+  "inputs": [
+    {
+      "name": "白鹅_零壁厚封闭",
+      "english": "Goose",
+      "family": "Goose",
+      "variant": "闭合",
+      "path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\白鹅_零壁厚封闭.pcd",
+      "pcd_file": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\白鹅_零壁厚封闭.pcd",
+      "sha256": "bc91dae4ea50871507850b965170be496c80350d1d2644d0669600e88e0775db",
+      "pcd_sha256": "bc91dae4ea50871507850b965170be496c80350d1d2644d0669600e88e0775db",
+      "point_count": 447047,
+      "reference_volume_m3": 1.1598294577401913,
+      "reference_basis": "Unrounded signed-volume magnitude of the supplied closed source OBJ; agrees with supplied five-decimal volume table.",
+      "supplied_volume_m3_5dp": 1.15983,
+      "source_obj": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\原有模型\\白鹅_零壁厚封闭.obj",
+      "source_obj_sha256": "3a2dc0145dac436af1a490502d8469d4944a213af5bb4bf9d40eab05b7e5f3f9",
+      "mesh_vertices": 185904,
+      "mesh_triangles": 371804,
+      "mesh_closed_consistently_oriented": true,
+      "bounds_m": [
+        [
+          -1.304006814956665,
+          -0.5396245718002319,
+          0.025192096829414368
+        ],
+        [
+          1.377515196800232,
+          0.5396185517311096,
+          2.699265956878662
+        ]
+      ],
+      "closed_bounds_m": [
+        [
+          -1.304006814956665,
+          -0.5396245718002319,
+          0.025192096829414368
+        ],
+        [
+          1.377515196800232,
+          0.5396185517311096,
+          2.699265956878662
+        ]
+      ],
+      "nearest_neighbor_quantiles_m": {
+        "0.01": 0.0007042523201605747,
+        "0.05": 0.0007309480346067324,
+        "0.5": 0.0022919876295379423,
+        "0.95": 0.004924854968285182,
+        "0.99": 0.005021043568094282
+      },
+      "nearest_neighbor_query_count": 5000,
+      "max_sampled_point_to_mesh_distance_m": 1.1402801958820523e-07,
+      "surface_validation_queries": 1000,
+      "identical_to_003_named_file": false,
+      "other_003_path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.003m）\\白鹅_零壁厚封闭.pcd",
+      "sampling_note": "Directory is labeled 0.005m; no uniform actual sampling interval inferred solely from name. Supplied coordinates unchanged.",
+      "output": "E:\\论文实验\\08_动物模型六方法对比\\20261106_170203\\results\\01_Full_pipeline"
+    },
+    {
+      "name": "金羽公鸡_零壁厚封闭",
+      "english": "Rooster",
+      "family": "Rooster",
+      "variant": "闭合",
+      "path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\金羽公鸡_零壁厚封闭.pcd",
+      "pcd_file": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\金羽公鸡_零壁厚封闭.pcd",
+      "sha256": "6908260c1048eb76eec1bc13ea400fb9a08c7bfc4f57ec96b3218aa0fa19da1c",
+      "pcd_sha256": "6908260c1048eb76eec1bc13ea400fb9a08c7bfc4f57ec96b3218aa0fa19da1c",
+      "point_count": 447092,
+      "reference_volume_m3": 1.1026248752699286,
+      "reference_basis": "Unrounded signed-volume magnitude of the supplied closed source OBJ; agrees with supplied five-decimal volume table.",
+      "supplied_volume_m3_5dp": 1.10262,
+      "source_obj": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\原有模型\\金羽公鸡_零壁厚封闭.obj",
+      "source_obj_sha256": "ec91ad4e926b93ce839ccdb300c4626b85978040485ea4971acbf37b201a16ee",
+      "mesh_vertices": 187256,
+      "mesh_triangles": 374508,
+      "mesh_closed_consistently_oriented": true,
+      "bounds_m": [
+        [
+          -1.36061429977417,
+          -0.47966429591178894,
+          0.04089396074414253
+        ],
+        [
+          1.3669962882995605,
+          0.47966262698173523,
+          2.548168182373047
+        ]
+      ],
+      "closed_bounds_m": [
+        [
+          -1.36061429977417,
+          -0.47966429591178894,
+          0.04089396074414253
+        ],
+        [
+          1.3669962882995605,
+          0.47966262698173523,
+          2.548168182373047
+        ]
+      ],
+      "nearest_neighbor_quantiles_m": {
+        "0.01": 0.000703720090524923,
+        "0.05": 0.0007438462031223757,
+        "0.5": 0.002282095562071585,
+        "0.95": 0.004909197231654563,
+        "0.99": 0.005037481531022859
+      },
+      "nearest_neighbor_query_count": 5000,
+      "max_sampled_point_to_mesh_distance_m": 1.0489452381916434e-07,
+      "surface_validation_queries": 1000,
+      "identical_to_003_named_file": false,
+      "other_003_path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.003m）\\金羽公鸡_零壁厚封闭.pcd",
+      "sampling_note": "Directory is labeled 0.005m; no uniform actual sampling interval inferred solely from name. Supplied coordinates unchanged.",
+      "output": "E:\\论文实验\\08_动物模型六方法对比\\20261106_170203\\results\\02_Full_pipeline"
+    },
+    {
+      "name": "黑白花牛_零壁厚封闭",
+      "english": "Cow",
+      "family": "Cow",
+      "variant": "闭合",
+      "path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\黑白花牛_零壁厚封闭.pcd",
+      "pcd_file": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\黑白花牛_零壁厚封闭.pcd",
+      "sha256": "393fac9da47f99c130d59a8f02c76bd5e51569a06aa093f46d17dea7a9269b31",
+      "pcd_sha256": "393fac9da47f99c130d59a8f02c76bd5e51569a06aa093f46d17dea7a9269b31",
+      "point_count": 1247704,
+      "reference_volume_m3": 4.710374175916469,
+      "reference_basis": "Unrounded signed-volume magnitude of the supplied closed source OBJ; agrees with supplied five-decimal volume table.",
+      "supplied_volume_m3_5dp": 4.71037,
+      "source_obj": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\原有模型\\黑白花牛_零壁厚封闭.obj",
+      "source_obj_sha256": "e3428470ed48bc604e71bf84696bac792ec251ad6179b752635b450f955cfc31",
+      "mesh_vertices": 231336,
+      "mesh_triangles": 462676,
+      "mesh_closed_consistently_oriented": true,
+      "bounds_m": [
+        [
+          -1.778804063796997,
+          -0.7466015815734863,
+          -1.9092525243759155
+        ],
+        [
+          2.5987470149993896,
+          0.7465975880622864,
+          1.25876784324646
+        ]
+      ],
+      "closed_bounds_m": [
+        [
+          -1.778804063796997,
+          -0.7466015815734863,
+          -1.9092525243759155
+        ],
+        [
+          2.5987470149993896,
+          0.7465975880622864,
+          1.25876784324646
+        ]
+      ],
+      "nearest_neighbor_quantiles_m": {
+        "0.01": 0.0007033321082655332,
+        "0.05": 0.0007328797924101456,
+        "0.5": 0.0023167718594529997,
+        "0.95": 0.0049203708704642505,
+        "0.99": 0.005023098627951452
+      },
+      "nearest_neighbor_query_count": 5000,
+      "max_sampled_point_to_mesh_distance_m": 9.610671987241264e-08,
+      "surface_validation_queries": 1000,
+      "identical_to_003_named_file": false,
+      "other_003_path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.003m）\\黑白花牛_零壁厚封闭.pcd",
+      "sampling_note": "Directory is labeled 0.005m; no uniform actual sampling interval inferred solely from name. Supplied coordinates unchanged.",
+      "output": "E:\\论文实验\\08_动物模型六方法对比\\20261106_170203\\results\\03_Full_pipeline"
+    },
+    {
+      "name": "灰象_零壁厚封闭",
+      "english": "Elephant",
+      "family": "Elephant",
+      "variant": "闭合",
+      "path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\灰象_零壁厚封闭.pcd",
+      "pcd_file": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\灰象_零壁厚封闭.pcd",
+      "sha256": "512f44e202926fe41093bd350863e6eb0963db7b1ecbe86538e952b04c8ff0eb",
+      "pcd_sha256": "512f44e202926fe41093bd350863e6eb0963db7b1ecbe86538e952b04c8ff0eb",
+      "point_count": 4694412,
+      "reference_volume_m3": 7.302248934544886,
+      "reference_basis": "Unrounded signed-volume magnitude of the supplied closed source OBJ; agrees with supplied five-decimal volume table.",
+      "supplied_volume_m3_5dp": 7.30225,
+      "source_obj": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\原有模型\\灰象_零壁厚封闭.obj",
+      "source_obj_sha256": "f55ba9b7f16b68c1abe8b5875de8532697f39443335359d2470ce5dcb470be7c",
+      "mesh_vertices": 238416,
+      "mesh_triangles": 476828,
+      "mesh_closed_consistently_oriented": true,
+      "bounds_m": [
+        [
+          -2.1034810543060303,
+          -0.8194943070411682,
+          0.00011581066792132333
+        ],
+        [
+          2.550135612487793,
+          0.8194913268089294,
+          3.258357048034668
+        ]
+      ],
+      "closed_bounds_m": [
+        [
+          -2.1034810543060303,
+          -0.8194943070411682,
+          0.00011581066792132333
+        ],
+        [
+          2.550135612487793,
+          0.8194913268089294,
+          3.258357048034668
+        ]
+      ],
+      "nearest_neighbor_quantiles_m": {
+        "0.01": 0.000701318325593201,
+        "0.05": 0.0007085349923918805,
+        "0.5": 0.0015974828609343207,
+        "0.95": 0.00281702945704006,
+        "0.99": 0.002895945817761125
+      },
+      "nearest_neighbor_query_count": 5000,
+      "max_sampled_point_to_mesh_distance_m": 1.1507288579640995e-07,
+      "surface_validation_queries": 1000,
+      "identical_to_003_named_file": true,
+      "other_003_path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.003m）\\灰象_零壁厚封闭.pcd",
+      "sampling_note": "Directory is labeled 0.005m; no uniform actual sampling interval inferred solely from name. Supplied coordinates unchanged.",
+      "output": "E:\\论文实验\\08_动物模型六方法对比\\20261106_170203\\results\\04_Full_pipeline"
+    },
+    {
+      "name": "棕鹿_零壁厚封闭",
+      "english": "Deer",
+      "family": "Deer",
+      "variant": "闭合",
+      "path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\棕鹿_零壁厚封闭.pcd",
+      "pcd_file": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\棕鹿_零壁厚封闭.pcd",
+      "sha256": "839db6e86282747719dfb0c5c737d193eb6837ede1892cb819ebcf9577200f27",
+      "pcd_sha256": "839db6e86282747719dfb0c5c737d193eb6837ede1892cb819ebcf9577200f27",
+      "point_count": 740286,
+      "reference_volume_m3": 1.5754477009721466,
+      "reference_basis": "Unrounded signed-volume magnitude of the supplied closed source OBJ; agrees with supplied five-decimal volume table.",
+      "supplied_volume_m3_5dp": 1.57545,
+      "source_obj": "E:\\多分支点云\\Blender生成的模型\\棕鹿_零壁厚封闭.obj",
+      "source_obj_sha256": "0ef1c2ecc605a1f86e6ef5a95771e6e074dcdca51332ea821148a3bdef0dba7b",
+      "mesh_vertices": 137552,
+      "mesh_triangles": 275100,
+      "mesh_closed_consistently_oriented": true,
+      "bounds_m": [
+        [
+          -1.5015310049057007,
+          -0.7327433824539185,
+          0.0013219332322478294
+        ],
+        [
+          2.1267013549804688,
+          0.7326962947845459,
+          4.425749778747559
+        ]
+      ],
+      "closed_bounds_m": [
+        [
+          -1.5015310049057007,
+          -0.7327433824539185,
+          0.0013219332322478294
+        ],
+        [
+          2.1267013549804688,
+          0.7326962947845459,
+          4.425749778747559
+        ]
+      ],
+      "nearest_neighbor_quantiles_m": {
+        "0.01": 0.00070143369087754,
+        "0.05": 0.0007228854289096088,
+        "0.5": 0.0023116046525740045,
+        "0.95": 0.004915487523096014,
+        "0.99": 0.005027419207254533
+      },
+      "nearest_neighbor_query_count": 5000,
+      "max_sampled_point_to_mesh_distance_m": 1.293861782277133e-07,
+      "surface_validation_queries": 1000,
+      "identical_to_003_named_file": false,
+      "other_003_path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.003m）\\棕鹿_零壁厚封闭.pcd",
+      "sampling_note": "Directory is labeled 0.005m; no uniform actual sampling interval inferred solely from name. Supplied coordinates unchanged.",
+      "output": "E:\\论文实验\\08_动物模型六方法对比\\20261106_170203\\results\\05_Full_pipeline"
+    },
+    {
+      "name": "赤褐章鱼_零壁厚封闭",
+      "english": "Octopus",
+      "family": "Octopus",
+      "variant": "闭合",
+      "path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\赤褐章鱼_零壁厚封闭.pcd",
+      "pcd_file": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\赤褐章鱼_零壁厚封闭.pcd",
+      "sha256": "a93af04d26a319b1b702befb94ffc5894d46dcb7ad820b5d9400be0b9264e297",
+      "pcd_sha256": "a93af04d26a319b1b702befb94ffc5894d46dcb7ad820b5d9400be0b9264e297",
+      "point_count": 1144099,
+      "reference_volume_m3": 3.226356492197587,
+      "reference_basis": "Unrounded signed-volume magnitude of the supplied closed source OBJ; agrees with supplied five-decimal volume table.",
+      "supplied_volume_m3_5dp": 3.22636,
+      "source_obj": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.005m）\\原有模型\\赤褐章鱼_零壁厚封闭.obj",
+      "source_obj_sha256": "e811093a65db9b8c6d7b0f9635584fcb66b4317b1a513c4124b1a1a27192398b",
+      "mesh_vertices": 213178,
+      "mesh_triangles": 426352,
+      "mesh_closed_consistently_oriented": true,
+      "bounds_m": [
+        [
+          -2.498098611831665,
+          -2.498049736022949,
+          -0.013593334704637527
+        ],
+        [
+          2.4968905448913574,
+          2.4969990253448486,
+          1.9484949111938477
+        ]
+      ],
+      "closed_bounds_m": [
+        [
+          -2.498098611831665,
+          -2.498049736022949,
+          -0.013593334704637527
+        ],
+        [
+          2.4968905448913574,
+          2.4969990253448486,
+          1.9484949111938477
+        ]
+      ],
+      "nearest_neighbor_quantiles_m": {
+        "0.01": 0.0007040006279956787,
+        "0.05": 0.0007385204027395249,
+        "0.5": 0.002303424529826891,
+        "0.95": 0.0049177524671985984,
+        "0.99": 0.005054113861155107
+      },
+      "nearest_neighbor_query_count": 5000,
+      "max_sampled_point_to_mesh_distance_m": 9.813359988277195e-08,
+      "surface_validation_queries": 1000,
+      "identical_to_003_named_file": false,
+      "other_003_path": "E:\\多分支点云\\Blender模型转成的pcd彩色点云及对应的体积文件（0.003m）\\赤褐章鱼_零壁厚封闭.pcd",
+      "sampling_note": "Directory is labeled 0.005m; no uniform actual sampling interval inferred solely from name. Supplied coordinates unchanged.",
+      "output": "E:\\论文实验\\08_动物模型六方法对比\\20261106_170203\\results\\06_Full_pipeline"
+    }
+  ],
+  "methods": [
+    "Full_pipeline",
+    "No_decomposition",
+    "PCA_2D_convex",
+    "Voxel_fill",
+    "Poisson_PCL",
+    "Convex_3D"
+  ],
+  "program_sha256": "eb3ab4bdf675cd5874fe04381477be4ff9eb60810bbfc7eea1d3dfb76e09e470",
+  "poisson_exe": "E:\\paper_experiment_runtime\\animals_20261106_170203\\poisson_batch.exe",
+  "poisson_exe_sha256": "1cb3797a848f142013c66c7bdb064dfc0f61f21d637987628b703c794a8e8851",
+  "runtime": "E:\\paper_experiment_runtime\\animals_20261106_170203",
+  "parameters": {
+    "working_voxel": 0.025,
+    "detail_voxel": 0.0125,
+    "core_factor": 0.62,
+    "step_m": 0.02,
+    "band_m": 0.005,
+    "top_band_m": 0.01,
+    "angular_bins": 180,
+    "guard": true,
+    "closure_gate": false,
+    "voxel_fill_m": 0.02,
+    "poisson_depth": 8,
+    "normal_radius_m": 0.02,
+    "normal_threads": 8,
+    "normal_orientation": "centroid viewpoint then flip all"
+  },
+  "protocol": "Six predetermined closed animal-shaped synthetic objects; all six configurations freshly evaluated. No resampling, input changes, model-specific tuning, mesh repair, or shared Volume access. Full pipeline exports colored regions; ablation uses same calculate_part on whole input. Global sectional baselines independently estimate matching PCA/planes. Core timers exclude I/O/export/visualization; single execution, different languages/threading."
+}

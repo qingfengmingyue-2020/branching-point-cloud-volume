@@ -1,0 +1,50 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "family": "01_Y形",
+      "closed_points": 780015,
+      "open_points": 732898,
+      "open_ends": 3,
+      "reference_volume_m3": 0.5066698666597437,
+      "exact_xyz_rgb_subset": true,
+      "finite": true,
+      "duplicates": 0
+    },
+    {
+      "family": "02_十字交叉型",
+      "closed_points": 943992,
+      "open_points": 888476,
+      "open_ends": 4,
+      "reference_volume_m3": 0.6610460567771387,
+      "exact_xyz_rgb_subset": true,
+      "finite": true,
+      "duplicates": 0
+    },
+    {
+      "family": "03_树状",
+      "closed_points": 930554,
+      "open_points": 897992,
+      "open_ends": 5,
+      "reference_volume_m3": 0.4589252712912975,
+      "exact_xyz_rgb_subset": true,
+      "finite": true,
+      "duplicates": 0
+    },
+    {
+      "family": "04_主根型",
+      "closed_points": 867748,
+      "open_points": 807795,
+      "open_ends": 6,
+      "reference_volume_m3": 0.5381874089941372,
+      "exact_xyz_rgb_subset": true,
+      "finite": true,
+      "duplicates": 0
+    }
+  ],
+  "source_inputs_unchanged": true,
+  "xyz_matches_original_source": true,
+  "rgb_updated_intentionally": true,
+  "paired_xyz_rgb_subset_reverified": true,
+  "current_pcd_hashes_recorded_in_model_parameters": true
+}

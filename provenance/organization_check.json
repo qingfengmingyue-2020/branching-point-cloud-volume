@@ -1,0 +1,15 @@
+{
+  "copied_files": 141,
+  "python_syntax_errors": [],
+  "data_copied": false,
+  "beam_specific_algorithm_included": false,
+  "full_paper_experiments_rerun": false,
+  "copied_hashes_verified": 141,
+  "runner_smoke_test": {
+    "synthetic_cylinder_points": 16160,
+    "without_decomposition_volume_m3": 0.12563141033645514,
+    "with_decomposition_volume_m3": 0.12563141033645514,
+    "existing_output_refused": true,
+    "scope": "入口连通性检查，不是整套论文复现"
+  }
+}

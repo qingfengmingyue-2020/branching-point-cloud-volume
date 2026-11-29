@@ -1,0 +1,29 @@
+{
+  "base_parameters": {
+    "THICKNESS": 0.02,
+    "D_SHORT": 0.005,
+    "TOP_BAND_WIDTH": 0.01,
+    "WORKING_VOXEL": 0.025,
+    "DETAIL_VOXEL": 0.0125,
+    "ROOT_SAFETY_MARGIN_M": 0.015,
+    "RECURSIVE_MIN_LENGTH_M": 0.12,
+    "SURFACE_CLOSURE_VOXEL": 0.03,
+    "AREA_METHOD": "component_radial_fit",
+    "GUARD_OPEN_COMPONENTS": true,
+    "ENABLE_SURFACE_CLOSURE_GATE": false,
+    "OPEN_VIEWER": false
+  },
+  "noise": {
+    "levels": {
+      "mild": 0.25,
+      "strong": 0.5
+    },
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "shared_standard_normal_per_input_seed": true
+  },
+  "reference": "closed entity volume; unchanged by noise"
+}

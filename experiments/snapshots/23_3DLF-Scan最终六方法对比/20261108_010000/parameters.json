@@ -1,0 +1,22 @@
+{
+  "sampling": "Stanford-style area candidates, 32x area/H^2; first actual candidate per 0.003 m voxel; fixed seeds 2026110700/702/704/705; interpolated RGB",
+  "scale": "longest bbox side to 2.0 m; isotropic",
+  "volume_parameters": {
+    "THICKNESS": 0.02,
+    "D_SHORT": 0.005,
+    "TOP_BAND_WIDTH": 0.01,
+    "AREA_METHOD": "component_radial_fit",
+    "GUARD_OPEN_COMPONENTS": true,
+    "ENABLE_SURFACE_CLOSURE_GATE": false,
+    "OPEN_VIEWER": false
+  },
+  "segmentation_parameters": {
+    "WORKING_VOXEL": 0.025,
+    "DETAIL_VOXEL": 0.0125,
+    "MIN_SLICE_POINTS": 12
+  },
+  "voxel_fill_m": 0.02,
+  "poisson_depth": 8,
+  "poisson_normal_radius_m": 0.02,
+  "reference": "capped scan mesh; self-intersection provisional"
+}

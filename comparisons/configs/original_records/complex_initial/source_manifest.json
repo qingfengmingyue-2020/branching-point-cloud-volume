@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "manifest": "input_manifest.csv",
+    "reference_volume": "unrounded signed-volume magnitude of supplied closed source OBJ; not 5-decimal TXT"
+  },
+  "rosa": {
+    "repo": "https://github.com/taiya/rosa",
+    "commit": "48d8283c2e217f741eee3b9894e2512d90d4a817",
+    "mex": "pcloud_isoncut.mexw64",
+    "entry": "rosa_main stages: preprocess -> drosa -> dcrosa -> lineextract -> recenter -> curve_write_cg",
+    "result": "2/6 completed; 4 failed at rosa_recenter dimension mismatch; no result"
+  },
+  "lbc": {
+    "repo": "https://github.com/meyerls/pc-skeletor",
+    "commit": "bf93f924dd2155b62a8c23506fe3a7b75116fa43",
+    "license": "MIT",
+    "source_hash_laplacian": "e7a6dabe405119d232d009662aeee0e3b5e20ee3bf20c369a2f07799e2a94fe6",
+    "source_hash_utility": "c8319cef8814f9507468d1f7adc145fa665bd4b029d964ee01b9dcb16e9b3662",
+    "entry": "LBC.extract_skeleton + extract_topology (FPS + Mistree MST + degree-2 simplify)"
+  },
+  "lccp": {
+    "library": "PCL 1.12.1",
+    "exe": "G:\\deepseek做多分支点云体积计算\\segmentation_tools\\x64\\Release\\segment_tool.exe",
+    "exe_sha256": "e239cabe3fdcd9a6907419651bd7c716725861c0293caaba9dbc3a74494d98d6",
+    "source": "G:\\deepseek做多分支点云体积计算\\segmentation_tools\\segment_tool.cpp",
+    "source_sha256": "685ab2bc7cd35e1314bcadfbbe0888c4a27ce5b3e650090c6711a4f17524562d",
+    "parameters": {
+      "voxel": 0.02,
+      "seed": 0.1,
+      "normal_radius": 0.03,
+      "min_size": 100,
+      "concavity_deg": 10,
+      "k_factor": 1,
+      "color_importance": 0.0
+    }
+  },
+  "frozen_program": {
+    "path": "G:\\deepseek做多分支点云体积计算\\program_v5_closure.py",
+    "sha256": "eb3ab4bdf675cd5874fe04381477be4ff9eb60810bbfc7eea1d3dfb76e09e470"
+  },
+  "historical_reuse": {
+    "dir": "E:\\论文实验\\08_动物模型六方法对比\\20261106_170203",
+    "methods": [
+      "Full_pipeline -> proposed_thickness",
+      "No_decomposition -> no_segmentation"
+    ],
+    "rows": 12
+  },
+  "l1_medial": "withdrawn from numeric comparison; historical build failure only",
+  "region": "historical incomplete; not rerun"
+}

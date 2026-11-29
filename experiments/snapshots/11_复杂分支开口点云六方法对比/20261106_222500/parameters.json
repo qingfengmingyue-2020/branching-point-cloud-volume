@@ -1,0 +1,37 @@
+{
+  "shared": {
+    "step_m": 0.02,
+    "band_m": 0.005,
+    "top_band_m": 0.01,
+    "area_method": "component_radial_fit",
+    "guard_open_components": true,
+    "closure_gate": false,
+    "display": false
+  },
+  "full_pipeline": {
+    "same_frozen_program": true
+  },
+  "no_decomposition": {
+    "whole_input_as_one_part": true
+  },
+  "pca_2d_convex": {
+    "global_pca": true,
+    "convex_hull_area": true
+  },
+  "voxel_fill": {
+    "voxel_m": 0.02,
+    "volume_formula": "(filled_voxels - 0.5*surface_voxels)*voxel_m^3",
+    "bounds_source": "open input bounds"
+  },
+  "poisson_pcl": {
+    "depth": 8,
+    "normal_radius_m": 0.02,
+    "normal_threads": 8,
+    "samples_per_node": 1,
+    "point_weight": 4
+  },
+  "convex_3d": {
+    "library": "SciPy ConvexHull",
+    "all_original_points": true
+  }
+}

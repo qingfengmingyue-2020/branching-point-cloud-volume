@@ -1,0 +1,68 @@
+{
+  "copied_sources": 34,
+  "copied_sources_sha256_verified": true,
+  "python_syntax_errors": [],
+  "github_uploaded": false,
+  "cpp_compilation_tested": false,
+  "matlab_pipeline_rerun": false,
+  "lbc_pipeline_rerun": true,
+  "checks": {
+    "python_syntax": "passed",
+    "copied_source_hashes": "34/34 passed",
+    "extracted_graph_functions": "AST-identical to original animal_common.py",
+    "pca2d_voxel_convex3d_no_decomposition": "passed on included Cylinder voxel 0.009m",
+    "poisson": "passed using existing historical PCL executable; not a fresh build",
+    "lccp": "passed using existing historical PCL executable; not a fresh build",
+    "lbc": "passed using existing Python 3.10 LBC environment",
+    "rosa_preprocessing": "passed with shared profile",
+    "rosa_mapping_and_volume": "passed using existing historical Y-shaped closed skeleton; MATLAB not rerun"
+  },
+  "sample_results": {
+    "volume": [
+      {
+        "method": "PCA_2D_convex",
+        "status": "ok",
+        "volume_m3": 0.9047830196035913
+      },
+      {
+        "method": "Voxel_fill",
+        "status": "ok",
+        "volume_m3": 0.8903520000000001
+      },
+      {
+        "method": "Convex_3D",
+        "status": "ok",
+        "volume_m3": 0.9046931928285169
+      },
+      {
+        "method": "No_decomposition",
+        "status": "ok",
+        "volume_m3": 0.9045732644335206
+      }
+    ],
+    "poisson": [
+      {
+        "method": "Poisson_PCL",
+        "status": "ok",
+        "volume_m3": 0.9047836581157518
+      }
+    ],
+    "lccp": {
+      "method": "lccp",
+      "volume_m3": 0.9030914258433619,
+      "part_count": 2
+    },
+    "lbc": {
+      "method": "lbc",
+      "volume_m3": 0.8472207669525853,
+      "part_count": 30
+    },
+    "rosa_mapping": {
+      "method": "rosa",
+      "volume_m3": 0.5080522155978768,
+      "part_count": 3
+    }
+  },
+  "scope": "Interface and dependency checks only; sample outputs are not replacement paper benchmark results. No full historical experiment replay.",
+  "existing_output_refused": true
+}

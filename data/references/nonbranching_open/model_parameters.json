@@ -1,0 +1,487 @@
+{
+  "complete": true,
+  "models": [
+    {
+      "name": "圆柱",
+      "file": "圆柱0.001_双端开口.pcd",
+      "opening_mode": "both_end_caps_removed",
+      "opening_count": 2,
+      "nominal_voxel_width_m": 0.001,
+      "scale": 1,
+      "units": "m",
+      "color_hex": "#409bdd",
+      "point_count": 5584064,
+      "closed_point_count": 6586688,
+      "removed_points": 1002624,
+      "removed_fraction": 0.1522197498955469,
+      "protected_cap_origin_rim_points": 0,
+      "source_pcd": "E:\\论文实验\\非分支闭合点云\\圆柱0.001.pcd",
+      "source_pcd_sha256": "5e9448b9588749a283d97a1614f7a710372e52feb22f8bddb5644db48bae8b58",
+      "source_obj": "E:\\非分叉结构点云\\模型\\03_圆柱体_零壁厚封闭.obj",
+      "source_obj_sha256": "965f97072a259f4d8fa5998d2d084b10f417626593ca21e3ec077fab547eaeb0",
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆柱0.001_来源面.npy",
+      "source_face_indices_sha256": "fc725f764d7023927bd70a878a6df9b260ce4e5827901b59459b62607066fad5",
+      "opening_geometry": [
+        {
+          "label": "lower",
+          "center_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "unit_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius_m": 0.4,
+          "source_cap_face_count": 512,
+          "boundary_edge_count": 512
+        },
+        {
+          "label": "upper",
+          "center_world_m": [
+            0.0,
+            0.0,
+            1.8
+          ],
+          "unit_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius_m": 0.4,
+          "source_cap_face_count": 512,
+          "boundary_edge_count": 512
+        }
+      ],
+      "geometry_parameters": {
+        "radius_m": 0.4,
+        "height_m": 1.8
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.4000000059604645,
+          -0.4000000059604645,
+          0.0
+        ],
+        [
+          0.4000000059604645,
+          0.4000000059604645,
+          1.7999999523162842
+        ]
+      ],
+      "closed_observed_bounds_m": [
+        [
+          -0.4000000059604645,
+          -0.4000000059604645,
+          0.0
+        ],
+        [
+          0.4000000059604645,
+          0.4000000059604645,
+          1.7999999523162842
+        ]
+      ],
+      "observed_bounds_change_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "bounds_note": "Deleting finite cap samples can slightly change sampled extrema without shortening sidewalls or moving points. Measured difference must remain below the nominal voxel width.",
+      "reference_volume_m3": 0.9047559519679463,
+      "analytic_volume_m3": 0.9047786842338605,
+      "reference_definition": "Complete original closed solid, not the open surface itself.",
+      "rim_tolerance_m": 4e-07,
+      "rim_policy": "Keep existing source rim vertices and cap-origin samples within tolerance of polygonal rim edges; no sidewall points removed and no points added.",
+      "point_indices_file": "E:\\论文实验\\非分支开口点云\\来源索引\\圆柱0.001_双端开口_原始点索引.npz",
+      "output_sha256": "c8782683f8d287e01586fca518ae8ba570d317143dae55dffc4dcfa30c11063f",
+      "validation": {
+        "exact_xyz_rgb_source_subset": true,
+        "original_point_order_preserved": true,
+        "sidewall_source_points_preserved": true,
+        "cap_interior_absent": true,
+        "source_geometry_scale_unchanged": true,
+        "observed_bounds_change_below_nominal_voxel": true,
+        "finite": true,
+        "duplicates": 0,
+        "single_color": true,
+        "open3d_readback_exact": true,
+        "source_files_unchanged": true
+      }
+    },
+    {
+      "name": "圆锥",
+      "file": "圆锥0.001_底面开口.pcd",
+      "opening_mode": "base_cap_removed",
+      "opening_count": 1,
+      "nominal_voxel_width_m": 0.001,
+      "scale": 1,
+      "units": "m",
+      "color_hex": "#ee795c",
+      "point_count": 4399846,
+      "closed_point_count": 5347808,
+      "removed_points": 947962,
+      "removed_fraction": 0.17726178651140803,
+      "protected_cap_origin_rim_points": 0,
+      "source_pcd": "E:\\论文实验\\非分支闭合点云\\圆锥0.001.pcd",
+      "source_pcd_sha256": "83fc6bde834dfe0fa621f5b0a1a30681cdc01b3ad2c94d81f10c4c124b32c0d9",
+      "source_obj": "E:\\非分叉结构点云\\模型\\07_圆锥体_零壁厚封闭.obj",
+      "source_obj_sha256": "7189ab3faaa1a4c5ae694d37ea3acbab764bd5605d81db7fb548fdd2f3126960",
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆锥0.001_来源面.npy",
+      "source_face_indices_sha256": "af6550db2173fd6893efc2caadf16972f72c3239c4209e53e0e594ce8ad94bbd",
+      "opening_geometry": [
+        {
+          "label": "base",
+          "center_world_m": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "unit_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius_m": 0.55,
+          "source_cap_face_count": 512,
+          "boundary_edge_count": 512
+        }
+      ],
+      "geometry_parameters": {
+        "bottom_radius_m": 0.55,
+        "height_m": 1.8,
+        "tip_radius_m": 0.0
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.550000011920929,
+          -0.550000011920929,
+          0.0
+        ],
+        [
+          0.550000011920929,
+          0.550000011920929,
+          1.7996257543563843
+        ]
+      ],
+      "closed_observed_bounds_m": [
+        [
+          -0.550000011920929,
+          -0.550000011920929,
+          0.0
+        ],
+        [
+          0.550000011920929,
+          0.550000011920929,
+          1.7996257543563843
+        ]
+      ],
+      "observed_bounds_change_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "bounds_note": "Deleting finite cap samples can slightly change sampled extrema without shortening sidewalls or moving points. Measured difference must remain below the nominal voxel width.",
+      "reference_volume_m3": 0.5701847439019184,
+      "analytic_volume_m3": 0.5701990666265476,
+      "reference_definition": "Complete original closed solid, not the open surface itself.",
+      "rim_tolerance_m": 4e-07,
+      "rim_policy": "Keep existing source rim vertices and cap-origin samples within tolerance of polygonal rim edges; no sidewall points removed and no points added.",
+      "point_indices_file": "E:\\论文实验\\非分支开口点云\\来源索引\\圆锥0.001_底面开口_原始点索引.npz",
+      "output_sha256": "8ccd10fc4a8c7bdd5bda3bddc0ace626ed182a73b044e3815a7906d4b83eaf1d",
+      "validation": {
+        "exact_xyz_rgb_source_subset": true,
+        "original_point_order_preserved": true,
+        "sidewall_source_points_preserved": true,
+        "cap_interior_absent": true,
+        "source_geometry_scale_unchanged": true,
+        "observed_bounds_change_below_nominal_voxel": true,
+        "finite": true,
+        "duplicates": 0,
+        "single_color": true,
+        "open3d_readback_exact": true,
+        "source_files_unchanged": true
+      }
+    },
+    {
+      "name": "弯管",
+      "file": "弯管0.001_双端开口.pcd",
+      "opening_mode": "both_end_caps_removed",
+      "opening_count": 2,
+      "nominal_voxel_width_m": 0.001,
+      "scale": 1,
+      "units": "m",
+      "color_hex": "#35ad7a",
+      "point_count": 3843827,
+      "closed_point_count": 4245938,
+      "removed_points": 402111,
+      "removed_fraction": 0.09470486851197545,
+      "protected_cap_origin_rim_points": 3,
+      "source_pcd": "E:\\论文实验\\非分支闭合点云\\弯管0.001.pcd",
+      "source_pcd_sha256": "8e416b2bced0838045c24d98203b20edd661eb379cb85d2831caf5deca6dfb57",
+      "source_obj": "E:\\非分叉结构点云\\模型\\05_弯曲管状实体_零壁厚封闭.obj",
+      "source_obj_sha256": "79ff9ae9cf073a3e2275a4d4d06d386a5723719a41c69391c2e0acb32140ef70",
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\弯管0.001_来源面.npy",
+      "source_face_indices_sha256": "8416f1950d404a7cd6678da8c355db7cc7723ab042dbe6b838ea21642e666f73",
+      "opening_geometry": [
+        {
+          "label": "start",
+          "center_world_m": [
+            0.5000000000000001,
+            0.0,
+            0.19052558883257653
+          ],
+          "unit_normal": [
+            0.8660254037844386,
+            0.0,
+            0.5000000000000001
+          ],
+          "radius_m": 0.22,
+          "source_cap_face_count": 512,
+          "boundary_edge_count": 512
+        },
+        {
+          "label": "end",
+          "center_world_m": [
+            0.5000000000000001,
+            0.0,
+            1.9225763964014537
+          ],
+          "unit_normal": [
+            -0.8660254037844386,
+            0.0,
+            0.5000000000000001
+          ],
+          "radius_m": 0.22,
+          "source_cap_face_count": 512,
+          "boundary_edge_count": 512
+        }
+      ],
+      "geometry_parameters": {
+        "centerline_radius_m": 1.0,
+        "cross_section_radius_m": 0.22,
+        "bend_angle_deg": 120.0,
+        "centerline_plane": "XZ",
+        "endpoint_caps": "planar disks normal to endpoint tangents"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        1.0565509926170151
+      ],
+      "bounds_m": [
+        [
+          0.38999998569488525,
+          -0.2199999988079071,
+          0.00029494852060452104
+        ],
+        [
+          1.2200000286102295,
+          0.2199999988079071,
+          2.1130876541137695
+        ]
+      ],
+      "closed_observed_bounds_m": [
+        [
+          0.38999998569488525,
+          -0.2199999988079071,
+          0.00029494852060452104
+        ],
+        [
+          1.2200000286102295,
+          0.2199999988079071,
+          2.1130876541137695
+        ]
+      ],
+      "observed_bounds_change_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "bounds_note": "Deleting finite cap samples can slightly change sampled extrema without shortening sidewalls or moving points. Measured difference must remain below the nominal voxel width.",
+      "reference_volume_m3": 0.3184476899309103,
+      "analytic_volume_m3": 0.3184592353418166,
+      "reference_definition": "Complete original closed solid, not the open surface itself.",
+      "rim_tolerance_m": 4e-07,
+      "rim_policy": "Keep existing source rim vertices and cap-origin samples within tolerance of polygonal rim edges; no sidewall points removed and no points added.",
+      "point_indices_file": "E:\\论文实验\\非分支开口点云\\来源索引\\弯管0.001_双端开口_原始点索引.npz",
+      "output_sha256": "c5c1a7dddf97322c7f30a6757e6d55c9a123136fa672ed685b409c98314c17fb",
+      "validation": {
+        "exact_xyz_rgb_source_subset": true,
+        "original_point_order_preserved": true,
+        "sidewall_source_points_preserved": true,
+        "cap_interior_absent": true,
+        "source_geometry_scale_unchanged": true,
+        "observed_bounds_change_below_nominal_voxel": true,
+        "finite": true,
+        "duplicates": 0,
+        "single_color": true,
+        "open3d_readback_exact": true,
+        "source_files_unchanged": true
+      }
+    },
+    {
+      "name": "单叶双曲面体",
+      "file": "单叶双曲面体0.001_双端开口.pcd",
+      "opening_mode": "both_end_caps_removed",
+      "opening_count": 2,
+      "nominal_voxel_width_m": 0.001,
+      "scale": 1,
+      "units": "m",
+      "color_hex": "#6375cf",
+      "point_count": 5736315,
+      "closed_point_count": 7510487,
+      "removed_points": 1774172,
+      "removed_fraction": 0.23622595978130312,
+      "protected_cap_origin_rim_points": 5,
+      "source_pcd": "E:\\论文实验\\非分支闭合点云\\单叶双曲面体0.001.pcd",
+      "source_pcd_sha256": "d17de40298cd85e0a1c91859e9575ec748a9211e9efda8d3f4089ee8831cc8a0",
+      "source_obj": "E:\\非分叉结构点云\\模型\\08_单叶双曲面体_零壁厚封闭.obj",
+      "source_obj_sha256": "ee0bf481f29e23bb0bcfbc18aa7c048f8575ff69b79e5ac7d77324c14bcf26c5",
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\单叶双曲面体0.001_来源面.npy",
+      "source_face_indices_sha256": "9c661a0036b83f49c3df64c29601329ba140ae7094613659f19eb6fc8019e4e2",
+      "opening_geometry": [
+        {
+          "label": "lower",
+          "center_world_m": [
+            0.0,
+            0.0,
+            7.105427357601002e-15
+          ],
+          "unit_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius_m": 0.5315072906367325,
+          "source_cap_face_count": 512,
+          "boundary_edge_count": 512
+        },
+        {
+          "label": "upper",
+          "center_world_m": [
+            0.0,
+            0.0,
+            1.6000000000000072
+          ],
+          "unit_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius_m": 0.5315072906367325,
+          "source_cap_face_count": 512,
+          "boundary_edge_count": 512
+        }
+      ],
+      "geometry_parameters": {
+        "a_m": 0.35,
+        "c_m": 0.7,
+        "local_z_min_m": -0.8,
+        "local_z_max_m": 0.8,
+        "equation_before_translation": "x^2/a^2 + y^2/a^2 - z^2/c^2 = 1",
+        "endpoint_caps": "planar disks"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        0.8000000000000071
+      ],
+      "bounds_m": [
+        [
+          -0.5314672589302063,
+          -0.5314672589302063,
+          0.0
+        ],
+        [
+          0.5314672589302063,
+          0.5314672589302063,
+          1.600000023841858
+        ]
+      ],
+      "closed_observed_bounds_m": [
+        [
+          -0.5314672589302063,
+          -0.5314869284629822,
+          0.0
+        ],
+        [
+          0.5314889550209045,
+          0.5314860343933105,
+          1.600000023841858
+        ]
+      ],
+      "observed_bounds_change_m": [
+        [
+          0.0,
+          1.9669532775878906e-05,
+          0.0
+        ],
+        [
+          -2.1696090698242188e-05,
+          -1.8775463104248047e-05,
+          0.0
+        ]
+      ],
+      "bounds_note": "Deleting finite cap samples can slightly change sampled extrema without shortening sidewalls or moving points. Measured difference must remain below the nominal voxel width.",
+      "reference_volume_m3": 0.88381866932389,
+      "analytic_volume_m3": 0.8838347332099286,
+      "reference_definition": "Complete original closed solid, not the open surface itself.",
+      "rim_tolerance_m": 4e-07,
+      "rim_policy": "Keep existing source rim vertices and cap-origin samples within tolerance of polygonal rim edges; no sidewall points removed and no points added.",
+      "point_indices_file": "E:\\论文实验\\非分支开口点云\\来源索引\\单叶双曲面体0.001_双端开口_原始点索引.npz",
+      "output_sha256": "fd4f44a89378a243ae86e85c4419b28d4bc5f3120434c869a74c65ed7c4cb8f1",
+      "validation": {
+        "exact_xyz_rgb_source_subset": true,
+        "original_point_order_preserved": true,
+        "sidewall_source_points_preserved": true,
+        "cap_interior_absent": true,
+        "source_geometry_scale_unchanged": true,
+        "observed_bounds_change_below_nominal_voxel": true,
+        "finite": true,
+        "duplicates": 0,
+        "single_color": true,
+        "open3d_readback_exact": true,
+        "source_files_unchanged": true
+      }
+    }
+  ],
+  "source_density": 0.001,
+  "new_sampling": false,
+  "points_added": false,
+  "random_deletion": false,
+  "segmentation_run": false,
+  "volume_estimator_run": false
+}

@@ -1,0 +1,7 @@
+# Historical LBC used Python 3.10 and numpy<2; use a separate environment.
+numpy<2
+networkx<3
+open3d
+scipy
+matplotlib
+pc-skeletor @ git+https://github.com/meyerls/pc-skeletor.git@bf93f924dd2155b62a8c23506fe3a7b75116fa43

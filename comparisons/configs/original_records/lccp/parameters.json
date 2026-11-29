@@ -1,0 +1,53 @@
+{
+  "frozen_parameters": {
+    "WORKING_VOXEL": 0.025,
+    "DETAIL_VOXEL": 0.0125,
+    "CORE_FACTOR": 0.62,
+    "MIN_REGION_FRACTION": 0.004,
+    "ROOT_SAFETY_MARGIN_M": 0.015,
+    "RECURSIVE_MIN_LENGTH_M": 0.12,
+    "RECURSIVE_MAX_DEPTH": 5,
+    "ENABLE_SECTION_ROOT_SEARCH": true,
+    "THICKNESS": 0.02,
+    "D_SHORT": 0.005,
+    "TOP_BAND_WIDTH": 0.01,
+    "AREA_METHOD": "component_radial_fit",
+    "ANGULAR_BINS": 180,
+    "EXPAND_SPARSE_INTERIOR": true,
+    "MIN_SLICE_POINTS": 12,
+    "COMPONENT_GAP_M": 0.0,
+    "COMPONENT_GAP_FACTOR": 4.0,
+    "FIT_NEIGHBOR_BINS": 1,
+    "FIT_MIN_POINTS": 8,
+    "FIT_MAX_REL_RESIDUAL": 0.03,
+    "ALLOW_COMPONENT_BAND_EXPANSION": false,
+    "GUARD_OPEN_COMPONENTS": true,
+    "MAX_UNRESOLVED_POINT_FRACTION": 0.02,
+    "ROOT_AREA_GROWTH_LIMIT": 2.5,
+    "ROOT_MAX_CORE_GROWTH": 0.1,
+    "CUT_OFFSET_VOXELS": 0.0
+  },
+  "gate_enabled": false,
+  "volume_function": "program_v5_closure.calculate_part",
+  "segmentation_tool": {
+    "path": "G:\\deepseek做多分支点云体积计算\\segmentation_tools\\x64\\Release\\segment_tool.exe",
+    "sha256": "e239cabe3fdcd9a6907419651bd7c716725861c0293caaba9dbc3a74494d98d6",
+    "source_sha256": "685ab2bc7cd35e1314bcadfbbe0888c4a27ce5b3e650090c6711a4f17524562d",
+    "lccp": {
+      "voxel": 0.02,
+      "seed": 0.1,
+      "normal_radius": 0.03,
+      "min_size": 100,
+      "concavity_deg": 10,
+      "k_factor": 1,
+      "color_importance": 0
+    },
+    "region_growing": {
+      "normal_radius": 0.03,
+      "neighbors": 30,
+      "smoothness_deg": 3,
+      "curvature": 1.0,
+      "min_size": 100
+    }
+  }
+}

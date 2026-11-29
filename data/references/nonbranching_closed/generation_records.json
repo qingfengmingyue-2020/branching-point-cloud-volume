@@ -1,0 +1,1069 @@
+{
+  "complete": true,
+  "models": [
+    {
+      "name": "圆柱",
+      "file": "圆柱0.001.pcd",
+      "voxel_m": 0.001,
+      "seed": 2026110600,
+      "point_count": 6586688,
+      "color_hex": "#409bdd",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\03_圆柱体_零壁厚封闭.obj",
+      "source_sha256": "965f97072a259f4d8fa5998d2d084b10f417626593ca21e3ec077fab547eaeb0",
+      "reference_volume_m3": 0.9047559519679463,
+      "analytic_volume_m3": 0.9047786842338605,
+      "geometry_parameters": {
+        "radius_m": 0.4,
+        "height_m": 1.8
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.4000000059604645,
+          -0.4000000059604645,
+          0.0
+        ],
+        [
+          0.4000000059604645,
+          0.4000000059604645,
+          1.7999999523162842
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.00024317684564375462,
+        "0.05": 0.0003921465519475144,
+        "0.5": 0.0007299165123973992,
+        "0.95": 0.0009524938528688454,
+        "0.99": 0.0010030494894766558
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.0506749909805585e-08,
+      "candidates": 110582987,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆柱0.001_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "5e9448b9588749a283d97a1614f7a710372e52feb22f8bddb5644db48bae8b58"
+    },
+    {
+      "name": "圆柱",
+      "file": "圆柱0.003.pcd",
+      "voxel_m": 0.003,
+      "seed": 2026110600,
+      "point_count": 736884,
+      "color_hex": "#409bdd",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\03_圆柱体_零壁厚封闭.obj",
+      "source_sha256": "965f97072a259f4d8fa5998d2d084b10f417626593ca21e3ec077fab547eaeb0",
+      "reference_volume_m3": 0.9047559519679463,
+      "analytic_volume_m3": 0.9047786842338605,
+      "geometry_parameters": {
+        "radius_m": 0.4,
+        "height_m": 1.8
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.39999568462371826,
+          -0.3999957740306854,
+          0.0
+        ],
+        [
+          0.3999961316585541,
+          0.3999963104724884,
+          1.7999999523162842
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0007193246360305354,
+        "0.05": 0.001099159781846281,
+        "0.5": 0.002173134918071679,
+        "0.95": 0.0028566098029444904,
+        "0.99": 0.0030087462430871408
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.0689097284290805e-08,
+      "candidates": 12286999,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆柱0.003_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "39c67fce3ee5cdd850e35c9435d8d1e8e15e8d95c0e9c067aab9c1947ef798c4"
+    },
+    {
+      "name": "圆柱",
+      "file": "圆柱0.005.pcd",
+      "voxel_m": 0.005,
+      "seed": 2026110600,
+      "point_count": 261504,
+      "color_hex": "#409bdd",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\03_圆柱体_零壁厚封闭.obj",
+      "source_sha256": "965f97072a259f4d8fa5998d2d084b10f417626593ca21e3ec077fab547eaeb0",
+      "reference_volume_m3": 0.9047559519679463,
+      "analytic_volume_m3": 0.9047786842338605,
+      "geometry_parameters": {
+        "radius_m": 0.4,
+        "height_m": 1.8
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.4000000059604645,
+          -0.4000000059604645,
+          0.0
+        ],
+        [
+          0.4000000059604645,
+          0.4000000059604645,
+          1.7999999523162842
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0013245550890348397,
+        "0.05": 0.00198548455475073,
+        "0.5": 0.0036433735851208494,
+        "0.95": 0.0047629993084759925,
+        "0.99": 0.005015772664016151
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.0737644656906197e-08,
+      "candidates": 4423320,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆柱0.005_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "fae98f10a2960332f5958667c4379cd487658f46ed67ef05b98a705e43f1d573"
+    },
+    {
+      "name": "圆柱",
+      "file": "圆柱0.007.pcd",
+      "voxel_m": 0.007,
+      "seed": 2026110600,
+      "point_count": 135463,
+      "color_hex": "#409bdd",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\03_圆柱体_零壁厚封闭.obj",
+      "source_sha256": "965f97072a259f4d8fa5998d2d084b10f417626593ca21e3ec077fab547eaeb0",
+      "reference_volume_m3": 0.9047559519679463,
+      "analytic_volume_m3": 0.9047786842338605,
+      "geometry_parameters": {
+        "radius_m": 0.4,
+        "height_m": 1.8
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.3999893069267273,
+          -0.3999922573566437,
+          0.0
+        ],
+        [
+          0.3999880850315094,
+          0.39999011158943176,
+          1.7999999523162842
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0016009018746517896,
+        "0.05": 0.0024505620405572033,
+        "0.5": 0.005011980792117737,
+        "0.95": 0.006662540921709928,
+        "0.99": 0.007034888625112552
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.0736379940959815e-08,
+      "candidates": 2256796,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆柱0.007_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "7d1d61edf5eb6d73f6001130dbfd3348427fedb464030152d8d6f58e746ce7ef"
+    },
+    {
+      "name": "圆柱",
+      "file": "圆柱0.009.pcd",
+      "voxel_m": 0.009,
+      "seed": 2026110600,
+      "point_count": 82356,
+      "color_hex": "#409bdd",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\03_圆柱体_零壁厚封闭.obj",
+      "source_sha256": "965f97072a259f4d8fa5998d2d084b10f417626593ca21e3ec077fab547eaeb0",
+      "reference_volume_m3": 0.9047559519679463,
+      "analytic_volume_m3": 0.9047786842338605,
+      "geometry_parameters": {
+        "radius_m": 0.4,
+        "height_m": 1.8
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.3999860882759094,
+          -0.39998674392700195,
+          0.0
+        ],
+        [
+          0.39998629689216614,
+          0.39998769760131836,
+          1.7999999523162842
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0022931486434343215,
+        "0.05": 0.0033219281150335365,
+        "0.5": 0.006431914926674364,
+        "0.95": 0.008546630900717432,
+        "0.99": 0.00898449728624
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.0490324619374103e-08,
+      "candidates": 1365223,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆柱0.009_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "c31bde4bafa98c6ff081c6651ec545defdea6138afc45351735938e66dfdc8a6"
+    },
+    {
+      "name": "圆锥",
+      "file": "圆锥0.001.pcd",
+      "voxel_m": 0.001,
+      "seed": 2026110601,
+      "point_count": 5347808,
+      "color_hex": "#ee795c",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\07_圆锥体_零壁厚封闭.obj",
+      "source_sha256": "7189ab3faaa1a4c5ae694d37ea3acbab764bd5605d81db7fb548fdd2f3126960",
+      "reference_volume_m3": 0.5701847439019184,
+      "analytic_volume_m3": 0.5701990666265476,
+      "geometry_parameters": {
+        "bottom_radius_m": 0.55,
+        "height_m": 1.8,
+        "tip_radius_m": 0.0
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.550000011920929,
+          -0.550000011920929,
+          0.0
+        ],
+        [
+          0.550000011920929,
+          0.550000011920929,
+          1.7996257543563843
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.00027244109646673657,
+        "0.05": 0.0003876176416575998,
+        "0.5": 0.0006971675605740419,
+        "0.95": 0.0009430217384780372,
+        "0.99": 0.0009986294156309797
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.9458996859468087e-08,
+      "candidates": 84048184,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆锥0.001_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "83fc6bde834dfe0fa621f5b0a1a30681cdc01b3ad2c94d81f10c4c124b32c0d9"
+    },
+    {
+      "name": "圆锥",
+      "file": "圆锥0.003.pcd",
+      "voxel_m": 0.003,
+      "seed": 2026110601,
+      "point_count": 593467,
+      "color_hex": "#ee795c",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\07_圆锥体_零壁厚封闭.obj",
+      "source_sha256": "7189ab3faaa1a4c5ae694d37ea3acbab764bd5605d81db7fb548fdd2f3126960",
+      "reference_volume_m3": 0.5701847439019184,
+      "analytic_volume_m3": 0.5701990666265476,
+      "geometry_parameters": {
+        "bottom_radius_m": 0.55,
+        "height_m": 1.8,
+        "tip_radius_m": 0.0
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.549619734287262,
+          -0.5497488379478455,
+          0.0
+        ],
+        [
+          0.5496801733970642,
+          0.5496820211410522,
+          1.7983028888702393
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0008162232888911667,
+        "0.05": 0.0011724483410393224,
+        "0.5": 0.0020940209954482354,
+        "0.95": 0.0028074558966995284,
+        "0.99": 0.0029752876921284176
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.9729397802240973e-08,
+      "candidates": 9338688,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆锥0.003_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "2f4c8a0d9bd2615bb291d8298585819cabeeda7f5bb38e34f85c164881318594"
+    },
+    {
+      "name": "圆锥",
+      "file": "圆锥0.005.pcd",
+      "voxel_m": 0.005,
+      "seed": 2026110601,
+      "point_count": 213334,
+      "color_hex": "#ee795c",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\07_圆锥体_零壁厚封闭.obj",
+      "source_sha256": "7189ab3faaa1a4c5ae694d37ea3acbab764bd5605d81db7fb548fdd2f3126960",
+      "reference_volume_m3": 0.5701847439019184,
+      "analytic_volume_m3": 0.5701990666265476,
+      "geometry_parameters": {
+        "bottom_radius_m": 0.55,
+        "height_m": 1.8,
+        "tip_radius_m": 0.0
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.550000011920929,
+          -0.550000011920929,
+          0.0
+        ],
+        [
+          0.550000011920929,
+          0.550000011920929,
+          1.7968151569366455
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.001370330132645965,
+        "0.05": 0.001965018308468508,
+        "0.5": 0.00350364199886582,
+        "0.95": 0.004683128877216662,
+        "0.99": 0.004972534722197277
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.847304533788515e-08,
+      "candidates": 3361928,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆锥0.005_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "ef4fa4fd72abe6b28e677802b00186eec69dbc99fbffad31d3ad44b420ce41ce"
+    },
+    {
+      "name": "圆锥",
+      "file": "圆锥0.007.pcd",
+      "voxel_m": 0.007,
+      "seed": 2026110601,
+      "point_count": 108864,
+      "color_hex": "#ee795c",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\07_圆锥体_零壁厚封闭.obj",
+      "source_sha256": "7189ab3faaa1a4c5ae694d37ea3acbab764bd5605d81db7fb548fdd2f3126960",
+      "reference_volume_m3": 0.5701847439019184,
+      "analytic_volume_m3": 0.5701990666265476,
+      "geometry_parameters": {
+        "bottom_radius_m": 0.55,
+        "height_m": 1.8,
+        "tip_radius_m": 0.0
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.5492392182350159,
+          -0.5492909550666809,
+          0.0
+        ],
+        [
+          0.5490556359291077,
+          0.549164354801178,
+          1.7999999523162842
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0018696224069820037,
+        "0.05": 0.002735978067022829,
+        "0.5": 0.004848620336861102,
+        "0.95": 0.006576527404877073,
+        "0.99": 0.00696653512376884
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.9529887492939735e-08,
+      "candidates": 1715270,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆锥0.007_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "8aa812c7628a47fb9cfe3a2bc3a0ac85b8145eaa9b7b527b649c9b4db74bc940"
+    },
+    {
+      "name": "圆锥",
+      "file": "圆锥0.009.pcd",
+      "voxel_m": 0.009,
+      "seed": 2026110601,
+      "point_count": 65759,
+      "color_hex": "#ee795c",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\07_圆锥体_零壁厚封闭.obj",
+      "source_sha256": "7189ab3faaa1a4c5ae694d37ea3acbab764bd5605d81db7fb548fdd2f3126960",
+      "reference_volume_m3": 0.5701847439019184,
+      "analytic_volume_m3": 0.5701990666265476,
+      "geometry_parameters": {
+        "bottom_radius_m": 0.55,
+        "height_m": 1.8,
+        "tip_radius_m": 0.0
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.5493538975715637,
+          -0.549487829208374,
+          0.0
+        ],
+        [
+          0.5496273040771484,
+          0.5494502782821655,
+          1.7956262826919556
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0024009278992249473,
+        "0.05": 0.0035513868437995473,
+        "0.5": 0.006264784730757079,
+        "0.95": 0.008409362236331258,
+        "0.99": 0.00889323256174714
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 2.9309590947630988e-08,
+      "candidates": 1037632,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\圆锥0.009_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "b7553bab048d73bbc80296c06f301f2938b49e7ebed2b4d3fb5f482e424d3153"
+    },
+    {
+      "name": "弯管",
+      "file": "弯管0.001.pcd",
+      "voxel_m": 0.001,
+      "seed": 2026110602,
+      "point_count": 4245938,
+      "color_hex": "#35ad7a",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\05_弯曲管状实体_零壁厚封闭.obj",
+      "source_sha256": "79ff9ae9cf073a3e2275a4d4d06d386a5723719a41c69391c2e0acb32140ef70",
+      "reference_volume_m3": 0.3184476899309103,
+      "analytic_volume_m3": 0.3184592353418166,
+      "geometry_parameters": {
+        "centerline_radius_m": 1.0,
+        "cross_section_radius_m": 0.22,
+        "bend_angle_deg": 120.0,
+        "centerline_plane": "XZ",
+        "endpoint_caps": "planar disks normal to endpoint tangents"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        1.0565509926170151
+      ],
+      "bounds_m": [
+        [
+          0.38999998569488525,
+          -0.2199999988079071,
+          0.00029494852060452104
+        ],
+        [
+          1.2200000286102295,
+          0.2199999988079071,
+          2.1130876541137695
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.00026817391245081496,
+        "0.05": 0.00039883382992399673,
+        "0.5": 0.0006683663185106158,
+        "0.95": 0.0009099821532859135,
+        "0.99": 0.000978742290374602
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 1.0706629452379753e-07,
+      "candidates": 63982883,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\弯管0.001_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "8e416b2bced0838045c24d98203b20edd661eb379cb85d2831caf5deca6dfb57"
+    },
+    {
+      "name": "弯管",
+      "file": "弯管0.003.pcd",
+      "voxel_m": 0.003,
+      "seed": 2026110602,
+      "point_count": 472818,
+      "color_hex": "#35ad7a",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\05_弯曲管状实体_零壁厚封闭.obj",
+      "source_sha256": "79ff9ae9cf073a3e2275a4d4d06d386a5723719a41c69391c2e0acb32140ef70",
+      "reference_volume_m3": 0.3184476899309103,
+      "analytic_volume_m3": 0.3184592353418166,
+      "geometry_parameters": {
+        "centerline_radius_m": 1.0,
+        "cross_section_radius_m": 0.22,
+        "bend_angle_deg": 120.0,
+        "centerline_plane": "XZ",
+        "endpoint_caps": "planar disks normal to endpoint tangents"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        1.0565509926170151
+      ],
+      "bounds_m": [
+        [
+          0.38999998569488525,
+          -0.2199999988079071,
+          0.0004901710781268775
+        ],
+        [
+          1.2199876308441162,
+          0.2199999988079071,
+          2.1130197048187256
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0007975868471727821,
+        "0.05": 0.0011770717375263315,
+        "0.5": 0.0020009691515625117,
+        "0.95": 0.0027091111018984456,
+        "0.99": 0.0029141514779991674
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 1.0871043432648737e-07,
+      "candidates": 7109210,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\弯管0.003_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "adc0de46c247e9b79bc76be6cae1f233000bdd930e34b855cd2a140cd31d88c4"
+    },
+    {
+      "name": "弯管",
+      "file": "弯管0.005.pcd",
+      "voxel_m": 0.005,
+      "seed": 2026110602,
+      "point_count": 169548,
+      "color_hex": "#35ad7a",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\05_弯曲管状实体_零壁厚封闭.obj",
+      "source_sha256": "79ff9ae9cf073a3e2275a4d4d06d386a5723719a41c69391c2e0acb32140ef70",
+      "reference_volume_m3": 0.3184476899309103,
+      "analytic_volume_m3": 0.3184592353418166,
+      "geometry_parameters": {
+        "centerline_radius_m": 1.0,
+        "cross_section_radius_m": 0.22,
+        "bend_angle_deg": 120.0,
+        "centerline_plane": "XZ",
+        "endpoint_caps": "planar disks normal to endpoint tangents"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        1.0565509926170151
+      ],
+      "bounds_m": [
+        [
+          0.38999998569488525,
+          -0.2199999988079071,
+          0.0014334778534248471
+        ],
+        [
+          1.2200000286102295,
+          0.2199999988079071,
+          2.1123268604278564
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0014001391236025458,
+        "0.05": 0.0020339902653851135,
+        "0.5": 0.0033643666674777616,
+        "0.95": 0.0045598626615166666,
+        "0.99": 0.004903665717976839
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 1.0859043480638335e-07,
+      "candidates": 2559316,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\弯管0.005_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "02c431a581cb395d94283b0dc0e813b6a88d95f09f7eb9e17b8cd7add03b954e"
+    },
+    {
+      "name": "弯管",
+      "file": "弯管0.007.pcd",
+      "voxel_m": 0.007,
+      "seed": 2026110602,
+      "point_count": 87278,
+      "color_hex": "#35ad7a",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\05_弯曲管状实体_零壁厚封闭.obj",
+      "source_sha256": "79ff9ae9cf073a3e2275a4d4d06d386a5723719a41c69391c2e0acb32140ef70",
+      "reference_volume_m3": 0.3184476899309103,
+      "analytic_volume_m3": 0.3184592353418166,
+      "geometry_parameters": {
+        "centerline_radius_m": 1.0,
+        "cross_section_radius_m": 0.22,
+        "bend_angle_deg": 120.0,
+        "centerline_plane": "XZ",
+        "endpoint_caps": "planar disks normal to endpoint tangents"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        1.0565509926170151
+      ],
+      "bounds_m": [
+        [
+          0.39000827074050903,
+          -0.2199999988079071,
+          0.002135387621819973
+        ],
+        [
+          1.219963550567627,
+          0.2199999988079071,
+          2.111572742462158
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.001979198893841349,
+        "0.05": 0.0027407231421895115,
+        "0.5": 0.004674628236469776,
+        "0.95": 0.006364845737412422,
+        "0.99": 0.006767446465703174
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 1.0583807428746947e-07,
+      "candidates": 1305774,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\弯管0.007_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "2e4f3f1c5ed89299991b0963cc10133c2e2afef08089f8344188f2b988d8511e"
+    },
+    {
+      "name": "弯管",
+      "file": "弯管0.009.pcd",
+      "voxel_m": 0.009,
+      "seed": 2026110602,
+      "point_count": 52846,
+      "color_hex": "#35ad7a",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\05_弯曲管状实体_零壁厚封闭.obj",
+      "source_sha256": "79ff9ae9cf073a3e2275a4d4d06d386a5723719a41c69391c2e0acb32140ef70",
+      "reference_volume_m3": 0.3184476899309103,
+      "analytic_volume_m3": 0.3184592353418166,
+      "geometry_parameters": {
+        "centerline_radius_m": 1.0,
+        "cross_section_radius_m": 0.22,
+        "bend_angle_deg": 120.0,
+        "centerline_plane": "XZ",
+        "endpoint_caps": "planar disks normal to endpoint tangents"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        1.0565509926170151
+      ],
+      "bounds_m": [
+        [
+          0.39046138525009155,
+          -0.2199999988079071,
+          0.0026171079371124506
+        ],
+        [
+          1.2199455499649048,
+          0.2199999988079071,
+          2.111016273498535
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.002457255463763666,
+        "0.05": 0.003486752054769311,
+        "0.5": 0.006003107526745213,
+        "0.95": 0.00818576402377926,
+        "0.99": 0.008742931482552056
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 1.0641452453448258e-07,
+      "candidates": 789913,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\弯管0.009_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "bf655ea025b7b53c2db8aeff1b296993029b978c6058c3ba7446248f60504dbb"
+    },
+    {
+      "name": "单叶双曲面体",
+      "file": "单叶双曲面体0.001.pcd",
+      "voxel_m": 0.001,
+      "seed": 2026110603,
+      "point_count": 7510487,
+      "color_hex": "#6375cf",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\08_单叶双曲面体_零壁厚封闭.obj",
+      "source_sha256": "ee0bf481f29e23bb0bcfbc18aa7c048f8575ff69b79e5ac7d77324c14bcf26c5",
+      "reference_volume_m3": 0.88381866932389,
+      "analytic_volume_m3": 0.8838347332099286,
+      "geometry_parameters": {
+        "a_m": 0.35,
+        "c_m": 0.7,
+        "local_z_min_m": -0.8,
+        "local_z_max_m": 0.8,
+        "equation_before_translation": "x^2/a^2 + y^2/a^2 - z^2/c^2 = 1",
+        "endpoint_caps": "planar disks"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        0.8000000000000071
+      ],
+      "bounds_m": [
+        [
+          -0.5314672589302063,
+          -0.5314869284629822,
+          0.0
+        ],
+        [
+          0.5314889550209045,
+          0.5314860343933105,
+          1.600000023841858
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.00027223929331606227,
+        "0.05": 0.0003935245677712029,
+        "0.5": 0.0007186672716812345,
+        "0.95": 0.0009447036303118317,
+        "0.99": 0.0009964589278295883
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 4.761772326511405e-08,
+      "candidates": 121911410,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\单叶双曲面体0.001_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "d17de40298cd85e0a1c91859e9575ec748a9211e9efda8d3f4089ee8831cc8a0"
+    },
+    {
+      "name": "单叶双曲面体",
+      "file": "单叶双曲面体0.003.pcd",
+      "voxel_m": 0.003,
+      "seed": 2026110603,
+      "point_count": 834190,
+      "color_hex": "#6375cf",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\08_单叶双曲面体_零壁厚封闭.obj",
+      "source_sha256": "ee0bf481f29e23bb0bcfbc18aa7c048f8575ff69b79e5ac7d77324c14bcf26c5",
+      "reference_volume_m3": 0.88381866932389,
+      "analytic_volume_m3": 0.8838347332099286,
+      "geometry_parameters": {
+        "a_m": 0.35,
+        "c_m": 0.7,
+        "local_z_min_m": -0.8,
+        "local_z_max_m": 0.8,
+        "equation_before_translation": "x^2/a^2 + y^2/a^2 - z^2/c^2 = 1",
+        "endpoint_caps": "planar disks"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        0.8000000000000071
+      ],
+      "bounds_m": [
+        [
+          -0.5314770340919495,
+          -0.5314932465553284,
+          0.0
+        ],
+        [
+          0.5314744114875793,
+          0.5314709544181824,
+          1.600000023841858
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0008287841198786986,
+        "0.05": 0.0012080352036159766,
+        "0.5": 0.0021472319290942116,
+        "0.95": 0.0028608392731943135,
+        "0.99": 0.003001693349720317
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 4.5084788904954035e-08,
+      "candidates": 13545713,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\单叶双曲面体0.003_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "1473456b019750cdd1eaabb767fa07bc05bd774552471f94d4138905f422faba"
+    },
+    {
+      "name": "单叶双曲面体",
+      "file": "单叶双曲面体0.005.pcd",
+      "voxel_m": 0.005,
+      "seed": 2026110603,
+      "point_count": 300679,
+      "color_hex": "#6375cf",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\08_单叶双曲面体_零壁厚封闭.obj",
+      "source_sha256": "ee0bf481f29e23bb0bcfbc18aa7c048f8575ff69b79e5ac7d77324c14bcf26c5",
+      "reference_volume_m3": 0.88381866932389,
+      "analytic_volume_m3": 0.8838347332099286,
+      "geometry_parameters": {
+        "a_m": 0.35,
+        "c_m": 0.7,
+        "local_z_min_m": -0.8,
+        "local_z_max_m": 0.8,
+        "equation_before_translation": "x^2/a^2 + y^2/a^2 - z^2/c^2 = 1",
+        "endpoint_caps": "planar disks"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        0.8000000000000071
+      ],
+      "bounds_m": [
+        [
+          -0.5314672589302063,
+          -0.5314932465553284,
+          0.0
+        ],
+        [
+          0.5313791632652283,
+          0.5314672589302063,
+          1.600000023841858
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0012826416137839778,
+        "0.05": 0.001939267979024083,
+        "0.5": 0.0035696305782091965,
+        "0.95": 0.004724911411780758,
+        "0.99": 0.004995571016489905
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 4.679597952209684e-08,
+      "candidates": 4876457,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\单叶双曲面体0.005_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "3fc30c54e5c667174eafc02fde35143ae74194698d681c82770d871f24fc5a9b"
+    },
+    {
+      "name": "单叶双曲面体",
+      "file": "单叶双曲面体0.007.pcd",
+      "voxel_m": 0.007,
+      "seed": 2026110603,
+      "point_count": 153373,
+      "color_hex": "#6375cf",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\08_单叶双曲面体_零壁厚封闭.obj",
+      "source_sha256": "ee0bf481f29e23bb0bcfbc18aa7c048f8575ff69b79e5ac7d77324c14bcf26c5",
+      "reference_volume_m3": 0.88381866932389,
+      "analytic_volume_m3": 0.8838347332099286,
+      "geometry_parameters": {
+        "a_m": 0.35,
+        "c_m": 0.7,
+        "local_z_min_m": -0.8,
+        "local_z_max_m": 0.8,
+        "equation_before_translation": "x^2/a^2 + y^2/a^2 - z^2/c^2 = 1",
+        "endpoint_caps": "planar disks"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        0.8000000000000071
+      ],
+      "bounds_m": [
+        [
+          -0.530297040939331,
+          -0.5301252603530884,
+          0.0
+        ],
+        [
+          0.5300526022911072,
+          0.5300703644752502,
+          1.600000023841858
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.0019090573119993504,
+        "0.05": 0.002733581093616678,
+        "0.5": 0.005016532285113699,
+        "0.95": 0.00663050051437751,
+        "0.99": 0.007024482552812721
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 4.3928069306056906e-08,
+      "candidates": 2487988,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\单叶双曲面体0.007_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "fcc1c9f2159f7befc8ea41c95923b9c8224b3e21fbf6c8056d9fb45cfe202734"
+    },
+    {
+      "name": "单叶双曲面体",
+      "file": "单叶双曲面体0.009.pcd",
+      "voxel_m": 0.009,
+      "seed": 2026110603,
+      "point_count": 92576,
+      "color_hex": "#6375cf",
+      "scale": 1,
+      "source_obj": "E:\\非分叉结构点云\\模型\\08_单叶双曲面体_零壁厚封闭.obj",
+      "source_sha256": "ee0bf481f29e23bb0bcfbc18aa7c048f8575ff69b79e5ac7d77324c14bcf26c5",
+      "reference_volume_m3": 0.88381866932389,
+      "analytic_volume_m3": 0.8838347332099286,
+      "geometry_parameters": {
+        "a_m": 0.35,
+        "c_m": 0.7,
+        "local_z_min_m": -0.8,
+        "local_z_max_m": 0.8,
+        "equation_before_translation": "x^2/a^2 + y^2/a^2 - z^2/c^2 = 1",
+        "endpoint_caps": "planar disks"
+      },
+      "translation_m": [
+        0.0,
+        0.0,
+        0.8000000000000071
+      ],
+      "bounds_m": [
+        [
+          -0.5314086079597473,
+          -0.5313472151756287,
+          0.0
+        ],
+        [
+          0.5314672589302063,
+          0.5314672589302063,
+          1.600000023841858
+        ]
+      ],
+      "nearest_distance_sample_quantiles_m": {
+        "0.01": 0.002450184874772043,
+        "0.05": 0.0035981930790796087,
+        "0.5": 0.006484898324905347,
+        "0.95": 0.008546819191907556,
+        "0.99": 0.008999925564529497
+      },
+      "nearest_query_count": 10000,
+      "maximum_sampled_source_face_plane_distance_m": 4.3568661974370917e-08,
+      "candidates": 1505080,
+      "source_face_indices": "E:\\论文实验\\非分支闭合点云\\采样来源\\单叶双曲面体0.009_来源面.npy",
+      "source_face_note": "-1 denotes an explicitly retained source mesh vertex; nonnegative indices refer to source OBJ triangulation order",
+      "finite": true,
+      "duplicates": 0,
+      "rgb_readback_exact": true,
+      "coordinates_readback_exact": true,
+      "sha256": "12b18307cbc3f5f5f08328a3425df05c4ccacd8dc022746a7471abf0a66f857e"
+    }
+  ],
+  "source_scale_unchanged": true,
+  "source_files_unchanged": true,
+  "elapsed_seconds": 156.03504943847656,
+  "nominal_spacing_note": "Voxel width, not strict equal spacing or minimum point distance. Samples are area-weighted surface candidates, choosing actual point nearest each occupied voxel center; no voxel centroids."
+}

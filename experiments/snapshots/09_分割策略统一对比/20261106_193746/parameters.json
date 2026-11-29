@@ -1,0 +1,41 @@
+{
+  "lbc": {
+    "init_contraction": 1.0,
+    "init_attraction": 0.5,
+    "max_contraction": 2048,
+    "max_attraction": 1024,
+    "step_wise_contraction_amplification": "auto",
+    "termination_ratio": 0.003,
+    "max_iteration_steps": 20,
+    "down_sample": -1,
+    "filter_nb_neighbors": 20,
+    "filter_std_ratio": 2.0,
+    "input_voxel_m": 0.05,
+    "input_point_cap": null,
+    "random_seed": 0,
+    "laplacian_mollify_factor": 1e-05,
+    "laplacian_n_neighbors": 30,
+    "fps_fraction": 0.1,
+    "fps_min_points": 15,
+    "mst_k_neighbours": 15,
+    "zero_artifact_radius_m": 0.01,
+    "normalization": "none; metric coordinates"
+  },
+  "downstream": {
+    "branch_node_rule": "degree != 2 are endpoints/junctions",
+    "path_rule": "walk degree-2 chains",
+    "distance": "Euclidean distance to sampled branch polyline (0.01 m sampling)",
+    "min_part_points": 6,
+    "unassigned_rule": "none; every original point assigned to nearest branch",
+    "short_branch_rule": "branches with <6 assigned points merged to nearest other branch"
+  },
+  "volume": {
+    "THICKNESS": 0.02,
+    "D_SHORT": 0.005,
+    "TOP_BAND_WIDTH": 0.01,
+    "AREA_METHOD": "component_radial_fit",
+    "GUARD_OPEN_COMPONENTS": true,
+    "ENABLE_SURFACE_CLOSURE_GATE": false,
+    "OPEN_VIEWER": false
+  }
+}

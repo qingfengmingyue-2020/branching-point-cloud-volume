@@ -1,0 +1,32 @@
+{
+  "source": "https://github.com/meyerls/pc-skeletor",
+  "commit": "bf93f924dd2155b62a8c23506fe3a7b75116fa43",
+  "license": "MIT",
+  "package_version": "1.0.1 (setup.py)",
+  "download": "GitHub zip archive of pinned commit",
+  "files": {
+    "pc_skeletor/laplacian.py": "e7a6dabe405119d232d009662aeee0e3b5e20ee3bf20c369a2f07799e2a94fe6",
+    "pc_skeletor/utility.py": "c8319cef8814f9507468d1f7adc145fa665bd4b029d964ee01b9dcb16e9b3662",
+    "pc_skeletor/base.py": "7ef7654aed919fa93a78dcf2987bf55272d72e90453aca10a61ea8aa86c0c833",
+    "requirements.txt": "dc0d4c2bcaa1f863b8f3b5b3e01a73af73fb431ae5ffeb46bf0ea861e24b1fc5",
+    "Readme.md": "3fb46d8949067f399def165c492722f5cb341fbef620d6c20fb3c0830482bbb8",
+    "LICENSE": "b0237e61b6345e67da8146c56ed59bcfee16951835d0c8260cafa236f8470d6b"
+  },
+  "call_chain": [
+    "LBC.__init__ -> set_amplification",
+    "LBC.extract_skeleton: robust_laplacian.point_cloud_laplacian(mollify_factor=1e-5,n_neighbors=30); sparse least squares; weight updates; max_iteration_steps=20; termination volume ratio 0.003",
+    "LBC.extract_topology: remove near-zero artifact <=0.01 m; FPS max(15,10% contracted points); Mistree MST (k_neighbours=15); simplify_graph removes degree-2 nodes; topology_graph"
+  ],
+  "downstream": "ours: branch paths between non-degree-2 nodes; nearest sampled branch segment; branches <6 assigned points merged",
+  "modifications": "none to pc_skeletor source; task-specific Python 3.10 venv only",
+  "random": "no explicit RNG in LBC; deterministic Open3D/FPS and Mistree; seed recorded as 0/not-applicable",
+  "build_logs": [
+    "build_logs/pip_bootstrap.log",
+    "build_logs/pip_lbc_core.log",
+    "build_logs/pip_mistree.log",
+    "build_logs/pip_pcskeletor_source.log",
+    "build_logs/pip_numpy_downgrade.log",
+    "build_logs/lbc_test2.log",
+    "build_logs/lbc_batch3.log"
+  ]
+}

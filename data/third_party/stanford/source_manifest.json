@@ -1,0 +1,48 @@
+{
+  "program": {
+    "path": "code/program_v5_closure.py",
+    "sha256": "eb3ab4bdf675cd5874fe04381477be4ff9eb60810bbfc7eea1d3dfb76e09e470"
+  },
+  "poisson": {
+    "path": "code/poisson_batch.exe",
+    "sha256": "1cb3797a848f142013c66c7bdb064dfc0f61f21d637987628b703c794a8e8851"
+  },
+  "inputs": [
+    {
+      "name": "bunny",
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\bunny.pcd",
+      "sha256": "2498f46f329aeef67242f825f469f52d6a766e79ecd6a281d15e37d82932cafb",
+      "source_model": "f84321a41392e65c50f30235215a6f058fa7264a886ed0c8e6f15406969cae54"
+    },
+    {
+      "name": "drill bit",
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\drill bit.pcd",
+      "sha256": "033a0741309761142c0f9d7dbdbdaafe00f62dd0c7d6169a245a332b0874dce7",
+      "source_model": "75e0f55bb3a390492cc28ac7c9473a605afd0455bf49bec4d6284cc84ca2b87d"
+    },
+    {
+      "name": "Happy Buddha",
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Happy Buddha.pcd",
+      "sha256": "7db54ce72bf60ac8fbc00843e877fd77ade86443c067924246417fabbcb75241",
+      "source_model": "baccf7acf25013347464684df32b29318e5c1f715caf89e56504db081e60719a"
+    },
+    {
+      "name": "Dragon",
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Dragon.pcd",
+      "sha256": "049595d9e37951c40a39f1479e065f188dcbfd184d40a68ce1b423a8b22faf66",
+      "source_model": "8df871ead8dc46e8836ac6c63ca83a96f4273ed6adffeddfa6ff4c660d72802a"
+    },
+    {
+      "name": "Armadillo",
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Armadillo.pcd",
+      "sha256": "664c07f59435433b5f4b47b8400157ca99a61845f51417e8179b83989eb39aad",
+      "source_model": "575531b6f1b689bdbde831e9164d61baa4364af0afb5a73e97b8ea98a64bb576"
+    },
+    {
+      "name": "lucy",
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\lucy.pcd",
+      "sha256": "4a04b381a900d72dd06b335c38b3b2344d59e920bbf557a62d1ead05184b632f",
+      "source_model": "9b0d4c23b796982485b7bd1208f068c1cd38a1c575caf5816c6ed7c03ea85f69"
+    }
+  ]
+}

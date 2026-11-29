@@ -1,0 +1,94 @@
+{
+  "inputs": [
+    {
+      "name": "bunny",
+      "path": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\bunny.pcd",
+      "pcd_file": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\bunny.pcd",
+      "sha256": "77af821b1794bb50acb5a28c8c693765c12100e42afde473240bae852ce428af",
+      "point_count": 1295013,
+      "reference_volume_m3": 1.6010193074911483,
+      "closed_bounds_m": [
+        [
+          -0.3168148994445801,
+          -0.8591025471687317,
+          -5.115925312042236
+        ],
+        [
+          1.5764864683151245,
+          1.1405847072601318,
+          -3.3625152111053467
+        ]
+      ],
+      "capped_mesh": "E:\\论文实验\\22_3DLF-Scan同尺度复测\\20261108_001500\\capped_meshes\\bunny_去圆盘_capped_scaled.ply",
+      "scale_s": 25.388183459803408
+    },
+    {
+      "name": "happy",
+      "path": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\happy.pcd",
+      "pcd_file": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\happy.pcd",
+      "sha256": "f666ef5b5963d0f34ff01741349c657408fe09ba091270b08a1b6235104b2560",
+      "point_count": 746669,
+      "reference_volume_m3": 0.39449257082861805,
+      "closed_bounds_m": [
+        [
+          0.3566738963127136,
+          -0.9811761975288391,
+          -4.7606000900268555
+        ],
+        [
+          1.1749764680862427,
+          1.0187749862670898,
+          -3.951343297958374
+        ]
+      ],
+      "capped_mesh": "E:\\论文实验\\22_3DLF-Scan同尺度复测\\20261108_001500\\capped_meshes\\happy_去圆盘_capped_scaled.ply",
+      "scale_s": 19.647363168329182
+    },
+    {
+      "name": "armadillo",
+      "path": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\armadillo.pcd",
+      "pcd_file": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\armadillo.pcd",
+      "sha256": "6cce4859018d93c85155030d8b29d921b72268234551c0dd692d75411e67bb8d",
+      "point_count": 975006,
+      "reference_volume_m3": 0.5713713773150614,
+      "closed_bounds_m": [
+        [
+          -0.304386168718338,
+          -0.9400597810745239,
+          -5.768542289733887
+        ],
+        [
+          1.4267706871032715,
+          1.0595955848693848,
+          -4.208349227905273
+        ]
+      ],
+      "capped_mesh": "E:\\论文实验\\22_3DLF-Scan同尺度复测\\20261108_001500\\capped_meshes\\armadillo_去圆盘_capped_scaled.ply",
+      "scale_s": 26.48780446894803
+    },
+    {
+      "name": "lucy",
+      "path": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\lucy.pcd",
+      "pcd_file": "E:\\论文实验\\23_3DLF-Scan最终六方法对比\\20261108_010000\\pcd\\lucy.pcd",
+      "sha256": "b8ab96d16c498c4943f55b89d34fff542e1cb22da578358f29ade3e35e35b128",
+      "point_count": 477492,
+      "reference_volume_m3": 0.15878579501398551,
+      "closed_bounds_m": [
+        [
+          0.37321633100509644,
+          -1.1046589612960815,
+          -4.358054161071777
+        ],
+        [
+          1.0799814462661743,
+          0.8948902487754822,
+          -3.3685808181762695
+        ]
+      ],
+      "capped_mesh": "E:\\论文实验\\22_3DLF-Scan同尺度复测\\20261108_001500\\capped_meshes\\lucy_去圆盘_capped_scaled.ply",
+      "scale_s": 17.393051351779214
+    }
+  ],
+  "runtime": "D:\\threeDLF23_runtime",
+  "poisson_exe": "D:\\threeDLF23_runtime\\poisson_batch.exe"
+}

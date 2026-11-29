@@ -1,0 +1,47 @@
+{
+  "rosa": {
+    "repo": "https://github.com/taiya/rosa",
+    "commit": "48d8283c2e217f741eee3b9894e2512d90d4a817",
+    "README_txt": "README.txt",
+    "core": "rosa_main.m",
+    "mex": "rosa_utils/pcloud_isoncut.cpp",
+    "downloaded_as": "GitHub ZIP",
+    "build": "MATLAB R2022a, MSVC 2019, KDTree taiya/kdtree master",
+    "source_manifest": [
+      {
+        "README.txt": "641153a81cc710a673c6d1c9755b8b5b05f29fea222c82872e4f245a1a5238a6"
+      },
+      {
+        "rosa_main.m": "3c4c27617fbfb53f511a8355bcd13079a8feddbbccac0de8f91d6fd1b23698a3"
+      },
+      {
+        "rosa_utils/pcloud_isoncut.cpp": "690af746d24db967b2194779c280c908059ee2a91cfc8c5df628eb09b014d26c"
+      }
+    ],
+    "build_logs": [
+      "build_logs/mex_build_ascii2.log",
+      "build_logs/rosa_batch.log"
+    ],
+    "compatibility_patch": "rosa_utils/vector.h (std::vector alias; build-only)"
+  },
+  "cloudtools": {
+    "repo": "https://github.com/jlowenz/cloudtools",
+    "commit": "6a6c78e93f23000146b2072aaf0a50aa2c4a8bd6",
+    "entry": "src/process_pcd.cpp -> pcd_skeleton",
+    "status": "build_blocked",
+    "cmake_error": "find_package(catkin) failed; Qt4/ANN/VCGLib also required; no WSL distro",
+    "build_log": "build_logs/cloudtools_cmake.log",
+    "build_logs": [
+      "build_logs/cloudtools_cmake.log",
+      "build_logs/cloudtools_msvc_old.log",
+      "build_logs/cloudtools_msvc_old_v142.log"
+    ]
+  },
+  "kdtree": {
+    "repo": "https://github.com/taiya/kdtree",
+    "branch": "master",
+    "build": "six MEX files compiled"
+  },
+  "input_manifest": "input_manifest.csv",
+  "compatibility_changes": "compatibility_changes.md"
+}

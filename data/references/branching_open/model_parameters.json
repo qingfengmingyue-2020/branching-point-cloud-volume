@@ -1,0 +1,1115 @@
+{
+  "models": [
+    {
+      "name": "01_Y形_零壁厚_全部末端开口",
+      "family": "01_Y形",
+      "variant": "全部末端开口",
+      "open_ends": 3,
+      "removed_cap_ids": [
+        0,
+        1,
+        2
+      ],
+      "reference_volume_m3": 0.5066698666597437,
+      "reference_basis": "Complete original closed boolean union mesh; not an intrinsic volume of the open surface",
+      "analytic_volume_m3": null,
+      "point_count": 732898,
+      "closed_point_count": 780015,
+      "removed_point_count": 47117,
+      "wall_thickness_m": 0.0,
+      "units": "m",
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -1.059999942779541,
+          -0.20000000298023224,
+          0.0
+        ],
+        [
+          1.059999942779541,
+          0.20000000298023224,
+          2.5199999809265137
+        ]
+      ],
+      "point_bounds_m": [
+        [
+          -1.059999942779541,
+          -0.20000000298023224,
+          0.0
+        ],
+        [
+          1.059999942779541,
+          0.20000000298023224,
+          2.5199999809265137
+        ]
+      ],
+      "segments_before_translation": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1.2
+          ],
+          0.2
+        ],
+        [
+          [
+            0,
+            0,
+            1.2
+          ],
+          [
+            0.9,
+            0,
+            2.4
+          ],
+          0.2
+        ],
+        [
+          [
+            0,
+            0,
+            1.2
+          ],
+          [
+            -0.9,
+            0,
+            2.4
+          ],
+          0.2
+        ]
+      ],
+      "internal_segment_starts_before_translation": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.06,
+          0.0,
+          1.1199999999999999
+        ],
+        [
+          0.06,
+          0.0,
+          1.1199999999999999
+        ]
+      ],
+      "caps": [
+        {
+          "cap_id": 0,
+          "center_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "radius_m": 0.2,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.12566291767090945
+        },
+        {
+          "cap_id": 1,
+          "center_m": [
+            0.9,
+            0.0,
+            2.4
+          ],
+          "outward_normal": [
+            0.6,
+            0.0,
+            0.8
+          ],
+          "radius_m": 0.2,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.12566291875019742
+        },
+        {
+          "cap_id": 2,
+          "center_m": [
+            -0.9,
+            0.0,
+            2.4
+          ],
+          "outward_normal": [
+            -0.6,
+            0.0,
+            0.8
+          ],
+          "radius_m": 0.2,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.12566291875019742
+        }
+      ],
+      "color_rgb": [
+        64,
+        155,
+        221
+      ],
+      "sampling": {
+        "nominal_voxel_m": 0.003,
+        "random_seed": 2026103100,
+        "candidate_density_per_area_voxel": 20,
+        "random_candidates": 11872649,
+        "strategy": "Area-weighted surface sampling + sparse voxel representative + mandatory shared rim vertices",
+        "extra_rim_points": 2810,
+        "strict_equal_spacing": false,
+        "nearest_neighbor_quantiles_m": {
+          "0": 0.00011696092021870478,
+          "0.01": 0.0007633274476008064,
+          "0.05": 0.0012091816778894483,
+          "0.5": 0.0020327451620110824,
+          "0.95": 0.0027553293800917592,
+          "0.99": 0.0029428013164499336,
+          "1": 0.0032269629865273918
+        },
+        "nearest_neighbor_query_sample": 50000,
+        "nearest_neighbor_statistics_basis": "Closed baseline before cap deletion; query subset against complete closed point set, not per-open-version or full-cloud extrema"
+      },
+      "resolution": 1024,
+      "convergence": [
+        {
+          "coarse_sections": 512,
+          "fine_sections": 1024,
+          "relative_volume_change": 1.8428607054995932e-05
+        }
+      ],
+      "topology": {
+        "connected_components": 1,
+        "boundary_edges": 3072,
+        "boundary_loops": 3,
+        "boundary_degree_two": true,
+        "nonmanifold_edges": 0
+      },
+      "cap_interior_point_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "source_subset_exact": true,
+      "source_point_index_file": "E:\\论文实验\\分支开口点云\\来源索引\\01_Y形_零壁厚_全部末端开口_索引.npz",
+      "pcd_file": "E:\\论文实验\\分支开口点云\\01_Y形_零壁厚_全部末端开口.pcd",
+      "pcd_sha256": "afedd9e67606851c1d29496005cda7cccd11ccbdf433b4d8bebf110f1389a87e",
+      "obj_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\01_Y形_零壁厚_全部末端开口.obj",
+      "obj_sha256": "6644bc9228a321a228bd1b2476cca913b2db8c285f70964ac804ba5806446866",
+      "blend_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\01_Y形_零壁厚_全部末端开口.blend",
+      "maximum_sampled_surface_distance_m": 1.1964679435750008e-07,
+      "mesh_float32_volume_relative_change": 0.0,
+      "numerical_mesh_regularization": null,
+      "blend_sha256": "966439b428fa66d2cab07d6170a7a4ae24fbda939e309b7e3eabaeb0902fb957",
+      "source_pcd_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\点云\\01_Y形_零壁厚_全部末端开口.pcd",
+      "source_indices_original_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\参数与参考体积\\01_Y形_零壁厚_全部末端开口_索引.npz",
+      "source_point_index_sha256": "d96b2a9e21f192d6e63032907211c07946fa804efb500a146a8d4c15ab63d30f",
+      "sampling_repeated": false,
+      "source_pcd_sha256": "82cfa2e6ed7fbac96049cdf79ce2fda69188b0fbafa724477a1409805c3b46fc",
+      "color_hex": "#409BDD",
+      "original_source_xyz_unchanged": true,
+      "original_source_rgb_preserved": false,
+      "recoloring": "Uniform pure color shared by closed/open pair; no coordinate changes."
+    },
+    {
+      "name": "02_十字交叉型_零壁厚_全部末端开口",
+      "family": "02_十字交叉型",
+      "variant": "全部末端开口",
+      "open_ends": 4,
+      "removed_cap_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference_volume_m3": 0.6610460567771387,
+      "reference_basis": "Complete original closed boolean union mesh; not an intrinsic volume of the open surface",
+      "analytic_volume_m3": null,
+      "point_count": 888476,
+      "closed_point_count": 943992,
+      "removed_point_count": 55516,
+      "wall_thickness_m": 0.0,
+      "units": "m",
+      "translation_m": [
+        0.0,
+        0.0,
+        1.399999976158142
+      ],
+      "bounds_m": [
+        [
+          -1.399999976158142,
+          -0.20000000298023224,
+          0.0
+        ],
+        [
+          1.399999976158142,
+          0.20000000298023224,
+          2.799999952316284
+        ]
+      ],
+      "point_bounds_m": [
+        [
+          -1.399999976158142,
+          -0.20000000298023224,
+          0.0
+        ],
+        [
+          1.399999976158142,
+          0.20000000298023224,
+          2.799999952316284
+        ]
+      ],
+      "segments_before_translation": [
+        [
+          [
+            -1.4,
+            0,
+            0
+          ],
+          [
+            1.4,
+            0,
+            0
+          ],
+          0.2
+        ],
+        [
+          [
+            0,
+            0,
+            -1.4
+          ],
+          [
+            0,
+            0,
+            1.4
+          ],
+          0.2
+        ]
+      ],
+      "internal_segment_starts_before_translation": [
+        [
+          -1.4,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ]
+      ],
+      "caps": [
+        {
+          "cap_id": 0,
+          "center_m": [
+            -1.4,
+            0.0,
+            1.399999976158142
+          ],
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "radius_m": 0.2,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.12566291561372783
+        },
+        {
+          "cap_id": 1,
+          "center_m": [
+            1.4,
+            0.0,
+            1.399999976158142
+          ],
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius_m": 0.2,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.12566291561372783
+        },
+        {
+          "cap_id": 2,
+          "center_m": [
+            0.0,
+            0.0,
+            -2.3841857821338408e-08
+          ],
+          "outward_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "radius_m": 0.2,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.12566291767090945
+        },
+        {
+          "cap_id": 3,
+          "center_m": [
+            0.0,
+            0.0,
+            2.799999976158142
+          ],
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius_m": 0.2,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.12566291767090945
+        }
+      ],
+      "color_rgb": [
+        238,
+        121,
+        92
+      ],
+      "sampling": {
+        "nominal_voxel_m": 0.003,
+        "random_seed": 2026103101,
+        "candidate_density_per_area_voxel": 20,
+        "random_candidates": 15332914,
+        "strategy": "Area-weighted surface sampling + sparse voxel representative + mandatory shared rim vertices",
+        "extra_rim_points": 3797,
+        "strict_equal_spacing": false,
+        "nearest_neighbor_quantiles_m": {
+          "0": 1.8802019538992722e-05,
+          "0.01": 0.0006485077168027191,
+          "0.05": 0.0010797372812483377,
+          "0.5": 0.0020922148654677797,
+          "0.95": 0.0028327230076695157,
+          "0.99": 0.002992030940352252,
+          "1": 0.0033161571141558112
+        },
+        "nearest_neighbor_query_sample": 50000,
+        "nearest_neighbor_statistics_basis": "Closed baseline before cap deletion; query subset against complete closed point set, not per-open-version or full-cloud extrema"
+      },
+      "resolution": 1024,
+      "convergence": [
+        {
+          "coarse_sections": 512,
+          "fine_sections": 1024,
+          "relative_volume_change": 1.821614205248736e-05
+        }
+      ],
+      "topology": {
+        "connected_components": 1,
+        "boundary_edges": 4096,
+        "boundary_loops": 4,
+        "boundary_degree_two": true,
+        "nonmanifold_edges": 0
+      },
+      "cap_interior_point_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "source_subset_exact": true,
+      "source_point_index_file": "E:\\论文实验\\分支开口点云\\来源索引\\02_十字交叉型_零壁厚_全部末端开口_索引.npz",
+      "pcd_file": "E:\\论文实验\\分支开口点云\\02_十字交叉型_零壁厚_全部末端开口.pcd",
+      "pcd_sha256": "1ce6a4efe4bc4af132582ce9cdaf610eef788278a048cb50c076c9be02e7fa0b",
+      "obj_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\02_十字交叉型_零壁厚_全部末端开口.obj",
+      "obj_sha256": "1c8a3405967ed7b1f5c5f2e102a9801f94af7af790050de58bf0ca7a34e8fcc6",
+      "blend_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\02_十字交叉型_零壁厚_全部末端开口.blend",
+      "maximum_sampled_surface_distance_m": 5.944190797671261e-08,
+      "mesh_float32_volume_relative_change": 7.697640531079058e-09,
+      "numerical_mesh_regularization": null,
+      "blend_sha256": "ab791317d48ba47be98142bfcd144871f9abef86a3139cdaa510bd73f850618c",
+      "source_pcd_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\点云\\02_十字交叉型_零壁厚_全部末端开口.pcd",
+      "source_indices_original_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\参数与参考体积\\02_十字交叉型_零壁厚_全部末端开口_索引.npz",
+      "source_point_index_sha256": "e67496826efc48810e54c64555649af84b99d13097626bb186cf0f2f1ee96361",
+      "sampling_repeated": false,
+      "source_pcd_sha256": "121f013dc8340ef7003db93023d72bf4846a67e6a144d94e3eabcc3fc68613bb",
+      "color_hex": "#EE795C",
+      "original_source_xyz_unchanged": true,
+      "original_source_rgb_preserved": false,
+      "recoloring": "Uniform pure color shared by closed/open pair; no coordinate changes."
+    },
+    {
+      "name": "03_树状_零壁厚_全部末端开口",
+      "family": "03_树状",
+      "variant": "全部末端开口",
+      "open_ends": 5,
+      "removed_cap_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reference_volume_m3": 0.4589252712912975,
+      "reference_basis": "Complete original closed boolean union mesh; not an intrinsic volume of the open surface",
+      "analytic_volume_m3": null,
+      "point_count": 897992,
+      "closed_point_count": 930554,
+      "removed_point_count": 32562,
+      "wall_thickness_m": 0.0,
+      "units": "m",
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -1.2300015687942505,
+          -0.43409377336502075,
+          0.0
+        ],
+        [
+          1.2300015687942505,
+          0.43409377336502075,
+          3.1522300243377686
+        ]
+      ],
+      "point_bounds_m": [
+        [
+          -1.2300015687942505,
+          -0.43409377336502075,
+          0.0
+        ],
+        [
+          1.2300015687942505,
+          0.43409377336502075,
+          3.1522300243377686
+        ]
+      ],
+      "segments_before_translation": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1.4
+          ],
+          0.22
+        ],
+        [
+          [
+            0,
+            0,
+            1.4
+          ],
+          [
+            0.7,
+            0,
+            2.3
+          ],
+          0.15
+        ],
+        [
+          [
+            0.7,
+            0,
+            2.3
+          ],
+          [
+            1.15,
+            0.35,
+            3.1
+          ],
+          0.09
+        ],
+        [
+          [
+            0.7,
+            0,
+            2.3
+          ],
+          [
+            1.15,
+            -0.35,
+            3.1
+          ],
+          0.09
+        ],
+        [
+          [
+            0,
+            0,
+            1.4
+          ],
+          [
+            -0.7,
+            0,
+            2.3
+          ],
+          0.15
+        ],
+        [
+          [
+            -0.7,
+            0,
+            2.3
+          ],
+          [
+            -1.15,
+            0.35,
+            3.1
+          ],
+          0.09
+        ],
+        [
+          [
+            -0.7,
+            0,
+            2.3
+          ],
+          [
+            -1.15,
+            -0.35,
+            3.1
+          ],
+          0.09
+        ]
+      ],
+      "internal_segment_starts_before_translation": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.046045546013619036,
+          0.0,
+          1.3407985836967755
+        ],
+        [
+          0.6793860427583488,
+          -0.016033077854617554,
+          2.263352964903731
+        ],
+        [
+          0.6793860427583488,
+          0.016033077854617554,
+          2.263352964903731
+        ],
+        [
+          0.046045546013619036,
+          0.0,
+          1.3407985836967755
+        ],
+        [
+          -0.6793860427583488,
+          -0.016033077854617554,
+          2.263352964903731
+        ],
+        [
+          -0.6793860427583488,
+          0.016033077854617554,
+          2.263352964903731
+        ]
+      ],
+      "caps": [
+        {
+          "cap_id": 0,
+          "center_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "radius_m": 0.22,
+          "face_count": 1022,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.15205213009483598
+        },
+        {
+          "cap_id": 1,
+          "center_m": [
+            1.15,
+            0.35,
+            3.1
+          ],
+          "outward_normal": [
+            0.4580879387033587,
+            0.3562906189915012,
+            0.8143785576948602
+          ],
+          "radius_m": 0.09,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.025446741510538946
+        },
+        {
+          "cap_id": 2,
+          "center_m": [
+            1.15,
+            -0.35,
+            3.1
+          ],
+          "outward_normal": [
+            0.4580879387033587,
+            -0.3562906189915012,
+            0.8143785576948602
+          ],
+          "radius_m": 0.09,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.025446741510538946
+        },
+        {
+          "cap_id": 3,
+          "center_m": [
+            -1.15,
+            0.35,
+            3.1
+          ],
+          "outward_normal": [
+            -0.4580879387033587,
+            0.3562906189915012,
+            0.8143785576948602
+          ],
+          "radius_m": 0.09,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.025446741510538946
+        },
+        {
+          "cap_id": 4,
+          "center_m": [
+            -1.15,
+            -0.35,
+            3.1
+          ],
+          "outward_normal": [
+            -0.4580879387033587,
+            -0.3562906189915012,
+            0.8143785576948602
+          ],
+          "radius_m": 0.09,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.025446741510538946
+        }
+      ],
+      "color_rgb": [
+        53,
+        173,
+        122
+      ],
+      "sampling": {
+        "nominal_voxel_m": 0.003,
+        "random_seed": 2026103102,
+        "candidate_density_per_area_voxel": 20,
+        "random_candidates": 14059578,
+        "strategy": "Area-weighted surface sampling + sparse voxel representative + mandatory shared rim vertices",
+        "extra_rim_points": 4776,
+        "strict_equal_spacing": false,
+        "nearest_neighbor_quantiles_m": {
+          "0": 5.443379295168464e-05,
+          "0.01": 0.0007499645018049151,
+          "0.05": 0.0012377388222609173,
+          "0.5": 0.0020158836968871352,
+          "0.95": 0.0027376577988868687,
+          "0.99": 0.002938191156471314,
+          "1": 0.003299463826982692
+        },
+        "nearest_neighbor_query_sample": 50000,
+        "nearest_neighbor_statistics_basis": "Closed baseline before cap deletion; query subset against complete closed point set, not per-open-version or full-cloud extrema"
+      },
+      "resolution": 1024,
+      "convergence": [
+        {
+          "coarse_sections": 512,
+          "fine_sections": 1024,
+          "relative_volume_change": 1.851196953317446e-05
+        }
+      ],
+      "topology": {
+        "connected_components": 1,
+        "boundary_edges": 5120,
+        "boundary_loops": 5,
+        "boundary_degree_two": true,
+        "nonmanifold_edges": 0
+      },
+      "cap_interior_point_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "source_subset_exact": true,
+      "source_point_index_file": "E:\\论文实验\\分支开口点云\\来源索引\\03_树状_零壁厚_全部末端开口_索引.npz",
+      "pcd_file": "E:\\论文实验\\分支开口点云\\03_树状_零壁厚_全部末端开口.pcd",
+      "pcd_sha256": "8e32280d1b1656149cc812849174a4f465d3bf4243c3c5f95bd915d33a4a28dd",
+      "obj_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\03_树状_零壁厚_全部末端开口.obj",
+      "obj_sha256": "a707ebfae7bd599e560cbe00b538a94d7b0e9ffaaf006b06658af34c9b74b41c",
+      "blend_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\03_树状_零壁厚_全部末端开口.blend",
+      "maximum_sampled_surface_distance_m": 1.1449464337832198e-07,
+      "mesh_float32_volume_relative_change": 5.176947657009943e-08,
+      "numerical_mesh_regularization": {
+        "method": "Manifold simplify at maximum of requested 1e-8 m and native numerical tolerance; removes degenerate boolean intersection slivers before float32 serialization",
+        "relative_volume_change": 5.176947657009943e-08
+      },
+      "blend_sha256": "503b1ac8f353e99cfb4891f9b2f4efdbc54e89e7e17c73d4ddae9426019d0f1f",
+      "source_pcd_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\点云\\03_树状_零壁厚_全部末端开口.pcd",
+      "source_indices_original_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\参数与参考体积\\03_树状_零壁厚_全部末端开口_索引.npz",
+      "source_point_index_sha256": "3c9ea217afea8df6a1a1cd1df1686de541a9fb1df27b6267d6f31fcc4551095f",
+      "sampling_repeated": false,
+      "source_pcd_sha256": "ff27253812888d75d524c88d48466ad0ee09e5e5357bc388ffa2efb532d12871",
+      "color_hex": "#35AD7A",
+      "original_source_xyz_unchanged": true,
+      "original_source_rgb_preserved": false,
+      "recoloring": "Uniform pure color shared by closed/open pair; no coordinate changes."
+    },
+    {
+      "name": "04_主根型_零壁厚_全部末端开口",
+      "family": "04_主根型",
+      "variant": "全部末端开口",
+      "open_ends": 6,
+      "removed_cap_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference_volume_m3": 0.5381874089941372,
+      "reference_basis": "Complete original closed boolean union mesh; not an intrinsic volume of the open surface",
+      "analytic_volume_m3": null,
+      "point_count": 807795,
+      "closed_point_count": 867748,
+      "removed_point_count": 59953,
+      "wall_thickness_m": 0.0,
+      "units": "m",
+      "translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bounds_m": [
+        [
+          -0.8320655226707458,
+          -0.7313048243522644,
+          0.0
+        ],
+        [
+          1.039642095565796,
+          0.9362444877624512,
+          3.0
+        ]
+      ],
+      "point_bounds_m": [
+        [
+          -0.8320655226707458,
+          -0.7313048243522644,
+          0.0
+        ],
+        [
+          1.039642095565796,
+          0.9362444877624512,
+          3.0
+        ]
+      ],
+      "segments_before_translation": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          0.22
+        ],
+        [
+          [
+            0,
+            0,
+            0.7
+          ],
+          [
+            1,
+            0,
+            0.35
+          ],
+          0.12
+        ],
+        [
+          [
+            0,
+            0,
+            1.3
+          ],
+          [
+            0,
+            0.9,
+            0.95
+          ],
+          0.1
+        ],
+        [
+          [
+            0,
+            0,
+            1.9
+          ],
+          [
+            -0.8,
+            0,
+            1.55
+          ],
+          0.08
+        ],
+        [
+          [
+            0,
+            0,
+            2.5
+          ],
+          [
+            0,
+            -0.7,
+            2.15
+          ],
+          0.07
+        ]
+      ],
+      "internal_segment_starts_before_translation": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.05663150138196105,
+          0.0,
+          0.7198210254836863
+        ],
+        [
+          0.0,
+          -0.0466002335770648,
+          1.3181223130577475
+        ],
+        [
+          0.03664629339608757,
+          0.0,
+          1.9160327533607882
+        ],
+        [
+          0.0,
+          0.03130495168499706,
+          2.5156524758424985
+        ]
+      ],
+      "caps": [
+        {
+          "cap_id": 0,
+          "center_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "radius_m": 0.22,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.15205213009483598
+        },
+        {
+          "cap_id": 1,
+          "center_m": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius_m": 0.22,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.15205213009483598
+        },
+        {
+          "cap_id": 2,
+          "center_m": [
+            1.0,
+            0.0,
+            0.35
+          ],
+          "outward_normal": [
+            0.9438583563660174,
+            0.0,
+            -0.33035042472810605
+          ],
+          "radius_m": 0.12,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.045238650371459084
+        },
+        {
+          "cap_id": 3,
+          "center_m": [
+            0.0,
+            0.9,
+            0.95
+          ],
+          "outward_normal": [
+            0.0,
+            0.932004671541296,
+            -0.36244626115494855
+          ],
+          "radius_m": 0.1,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.031415728968861426
+        },
+        {
+          "cap_id": 4,
+          "center_m": [
+            -0.8,
+            0.0,
+            1.55
+          ],
+          "outward_normal": [
+            -0.9161573349021892,
+            0.0,
+            -0.4008188340197076
+          ],
+          "radius_m": 0.08,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.020106067059739698
+        },
+        {
+          "cap_id": 5,
+          "center_m": [
+            0.0,
+            -0.7,
+            2.15
+          ],
+          "outward_normal": [
+            0.0,
+            -0.8944271909999159,
+            -0.44721359549995804
+          ],
+          "radius_m": 0.07,
+          "face_count": 1024,
+          "rim_vertex_count": 1024,
+          "area_m2": 0.015393707192348484
+        }
+      ],
+      "color_rgb": [
+        141,
+        112,
+        207
+      ],
+      "sampling": {
+        "nominal_voxel_m": 0.003,
+        "random_seed": 2026103103,
+        "candidate_density_per_area_voxel": 20,
+        "random_candidates": 13562972,
+        "strategy": "Area-weighted surface sampling + sparse voxel representative + mandatory shared rim vertices",
+        "extra_rim_points": 5524,
+        "strict_equal_spacing": false,
+        "nearest_neighbor_quantiles_m": {
+          "0": 6.963844344337524e-06,
+          "0.01": 0.0005787573750766002,
+          "0.05": 0.0010623092778081484,
+          "0.5": 0.0020201055707264525,
+          "0.95": 0.00279779362452436,
+          "0.99": 0.002972722479120495,
+          "1": 0.0033386301887435295
+        },
+        "nearest_neighbor_query_sample": 50000,
+        "nearest_neighbor_statistics_basis": "Closed baseline before cap deletion; query subset against complete closed point set, not per-open-version or full-cloud extrema"
+      },
+      "resolution": 1024,
+      "convergence": [
+        {
+          "coarse_sections": 512,
+          "fine_sections": 1024,
+          "relative_volume_change": 1.837212340681316e-05
+        }
+      ],
+      "topology": {
+        "connected_components": 1,
+        "boundary_edges": 6144,
+        "boundary_loops": 6,
+        "boundary_degree_two": true,
+        "nonmanifold_edges": 0
+      },
+      "cap_interior_point_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "source_subset_exact": true,
+      "source_point_index_file": "E:\\论文实验\\分支开口点云\\来源索引\\04_主根型_零壁厚_全部末端开口_索引.npz",
+      "pcd_file": "E:\\论文实验\\分支开口点云\\04_主根型_零壁厚_全部末端开口.pcd",
+      "pcd_sha256": "b96cbb8f531651d3cecae7c4e6aba1c11b55e6331de820ea7932648ef175f774",
+      "obj_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\04_主根型_零壁厚_全部末端开口.obj",
+      "obj_sha256": "6f7bbbd7c46135a899894e4ec0f5f5d9a7c1f8975c380064ddd10b3c4a83654d",
+      "blend_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\模型\\04_主根型_零壁厚_全部末端开口.blend",
+      "maximum_sampled_surface_distance_m": 1.1210138753188098e-07,
+      "mesh_float32_volume_relative_change": 0.0,
+      "numerical_mesh_regularization": null,
+      "blend_sha256": "7c21d36b0795d0ac0c751850b39cacf4f570c59ec4db50fc45d1315f5903be3b",
+      "source_pcd_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\点云\\04_主根型_零壁厚_全部末端开口.pcd",
+      "source_indices_original_file": "E:\\多分支点云_开口\\规则多分支端盖开口_v1\\参数与参考体积\\04_主根型_零壁厚_全部末端开口_索引.npz",
+      "source_point_index_sha256": "ebcc37972b6da1d053fbcdcdd366a43006060586d8e61b89057fdeb320156591",
+      "sampling_repeated": false,
+      "source_pcd_sha256": "04b859b234bf530d6ada9624b1ab027017cabfc5754c92d4ec5e2d625a7ccfed",
+      "color_hex": "#8D70CF",
+      "original_source_xyz_unchanged": true,
+      "original_source_rgb_preserved": false,
+      "recoloring": "Uniform pure color shared by closed/open pair; no coordinate changes."
+    }
+  ],
+  "dataset": "Four regular branching geometries; 全部末端开口",
+  "source_dataset": "E:\\多分支点云_开口\\规则多分支端盖开口_v1",
+  "nominal_voxel_width_m": 0.003,
+  "length_unit": "m",
+  "volume_unit": "m3",
+  "sampling_repeated": false,
+  "segmentation_or_estimator_run": false,
+  "color_only_update": true
+}

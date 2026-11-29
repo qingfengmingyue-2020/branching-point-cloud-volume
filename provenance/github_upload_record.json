@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/qingfengmingyue-2020/pointcloud-volume-calculation",
+  "package_path": "branching-volume-measurement",
+  "commit": "108c52ead02f5da102335275a8fe1b192b766639",
+  "remote_lfs_objects_available": 99,
+  "download_sample": "synthetic/nonbranching_open/voxel_0.009m/Curved_tube_terminal_open_voxel_0.009m.pcd",
+  "sample_sha256_verified": true
+}

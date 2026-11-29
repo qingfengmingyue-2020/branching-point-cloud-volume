@@ -1,0 +1,18 @@
+{
+  "rosa": {
+    "repo": "https://github.com/taiya/rosa",
+    "commit": "48d8283c2e217f741eee3b9894e2512d90d4a817",
+    "source": "D:\\segmentation_build\\rosa-48d8283c2e217f741eee3b9894e2512d90d4a817",
+    "recenter_sha256": "31906c375fcadc90db43d41fa0a99bae9796eeb4b99c129feb798d97bef2d784",
+    "main_sha256": "3c4c27617fbfb53f511a8355bcd13079a8feddbbccac0de8f91d6fd1b23698a3"
+  },
+  "program": {
+    "path": "code/program_v5_closure.py",
+    "sha256": "eb3ab4bdf675cd5874fe04381477be4ff9eb60810bbfc7eea1d3dfb76e09e470"
+  },
+  "old_run": "E:\\论文实验\\10_动物模型分割策略对比\\20261106_204500",
+  "open_runs": [
+    "E:\\论文实验\\12_复杂开口点云分割策略对比\\20261106_230500",
+    "E:\\论文实验\\13_复杂开口点云ROSA验证\\20261106_231500"
+  ]
+}

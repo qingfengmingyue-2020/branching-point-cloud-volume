@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and dataset record."
+title: "Volume Measurement of Branching Point Clouds with Terminal Openings via Automatic Geometric Decomposition \u2014 code and experimental datasets"
+version: 1.0.1
+date-released: 2026-11-29
+authors:
+  - family-names: Tian
+    given-names: Pengju
+repository-code: "https://github.com/qingfengmingyue-2020/branching-point-cloud-volume"

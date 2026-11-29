@@ -1,0 +1,234 @@
+{
+  "inputs": [
+    {
+      "name": "bunny",
+      "english": "bunny",
+      "input_path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\bunny.pcd",
+      "sha256": "2498f46f329aeef67242f825f469f52d6a766e79ecd6a281d15e37d82932cafb",
+      "input_sha256": "2498f46f329aeef67242f825f469f52d6a766e79ecd6a281d15e37d82932cafb",
+      "point_count": 1393913,
+      "bbox_min": [
+        -1.2147488594055176,
+        0.4288991391658783,
+        -0.7947019934654236
+      ],
+      "bbox_max": [
+        0.782630205154419,
+        2.3973991870880127,
+        0.7537872195243835
+      ],
+      "closed_bounds_m": [
+        [
+          -1.2147488594055176,
+          0.4288991391658783,
+          -0.7947019934654236
+        ],
+        [
+          0.782630205154419,
+          2.3973991870880127,
+          0.7537872195243835
+        ]
+      ],
+      "reference_volume_m3": null,
+      "reference_status": "invalid_as_closed_volume_reference",
+      "signed_mesh_volume_diagnostic_m3": 1.5511129899947227,
+      "source_model": "f84321a41392e65c50f30235215a6f058fa7264a886ed0c8e6f15406969cae54",
+      "nominal_voxel_width_m": 0.003,
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\bunny.pcd",
+      "pcd_file": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\bunny.pcd",
+      "pcd_sha256": "2498f46f329aeef67242f825f469f52d6a766e79ecd6a281d15e37d82932cafb"
+    },
+    {
+      "name": "drill bit",
+      "english": "drill bit",
+      "input_path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\drill bit.pcd",
+      "sha256": "033a0741309761142c0f9d7dbdbdaafe00f62dd0c7d6169a245a332b0874dce7",
+      "input_sha256": "033a0741309761142c0f9d7dbdbdaafe00f62dd0c7d6169a245a332b0874dce7",
+      "point_count": 112968,
+      "bbox_min": [
+        -0.02295527420938015,
+        8.919661521911621,
+        0.99306720495224
+      ],
+      "bbox_max": [
+        0.1268640011548996,
+        10.918340682983398,
+        1.2207673788070679
+      ],
+      "closed_bounds_m": [
+        [
+          -0.02295527420938015,
+          8.919661521911621,
+          0.99306720495224
+        ],
+        [
+          0.1268640011548996,
+          10.918340682983398,
+          1.2207673788070679
+        ]
+      ],
+      "reference_volume_m3": null,
+      "reference_status": "invalid_as_closed_volume_reference",
+      "signed_mesh_volume_diagnostic_m3": 0.014358940568857082,
+      "source_model": "75e0f55bb3a390492cc28ac7c9473a605afd0455bf49bec4d6284cc84ca2b87d",
+      "nominal_voxel_width_m": 0.003,
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\drill bit.pcd",
+      "pcd_file": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\drill bit.pcd",
+      "pcd_sha256": "033a0741309761142c0f9d7dbdbdaafe00f62dd0c7d6169a245a332b0874dce7"
+    },
+    {
+      "name": "Happy Buddha",
+      "english": "Happy Buddha",
+      "input_path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Happy Buddha.pcd",
+      "sha256": "7db54ce72bf60ac8fbc00843e877fd77ade86443c067924246417fabbcb75241",
+      "input_sha256": "7db54ce72bf60ac8fbc00843e877fd77ade86443c067924246417fabbcb75241",
+      "point_count": 838341,
+      "bbox_min": [
+        -0.465546578168869,
+        0.5026717782020569,
+        -0.4786790609359741
+      ],
+      "bbox_max": [
+        0.35567164421081543,
+        2.5024454593658447,
+        0.34356871247291565
+      ],
+      "closed_bounds_m": [
+        [
+          -0.465546578168869,
+          0.5026717782020569,
+          -0.4786790609359741
+        ],
+        [
+          0.35567164421081543,
+          2.5024454593658447,
+          0.34356871247291565
+        ]
+      ],
+      "reference_volume_m3": null,
+      "reference_status": "invalid_as_closed_volume_reference",
+      "signed_mesh_volume_diagnostic_m3": 0.3649212523486261,
+      "source_model": "baccf7acf25013347464684df32b29318e5c1f715caf89e56504db081e60719a",
+      "nominal_voxel_width_m": 0.003,
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Happy Buddha.pcd",
+      "pcd_file": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Happy Buddha.pcd",
+      "pcd_sha256": "7db54ce72bf60ac8fbc00843e877fd77ade86443c067924246417fabbcb75241"
+    },
+    {
+      "name": "Dragon",
+      "english": "Dragon",
+      "input_path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Dragon.pcd",
+      "sha256": "049595d9e37951c40a39f1479e065f188dcbfd184d40a68ce1b423a8b22faf66",
+      "input_sha256": "049595d9e37951c40a39f1479e065f188dcbfd184d40a68ce1b423a8b22faf66",
+      "point_count": 1052257,
+      "bbox_min": [
+        -1.057231068611145,
+        0.5148064494132996,
+        -0.4919414818286896
+      ],
+      "bbox_max": [
+        0.9424828886985779,
+        1.924594521522522,
+        0.4021672308444977
+      ],
+      "closed_bounds_m": [
+        [
+          -1.057231068611145,
+          0.5148064494132996,
+          -0.4919414818286896
+        ],
+        [
+          0.9424828886985779,
+          1.924594521522522,
+          0.4021672308444977
+        ]
+      ],
+      "reference_volume_m3": null,
+      "reference_status": "invalid_as_closed_volume_reference",
+      "signed_mesh_volume_diagnostic_m3": 0.44484579011754927,
+      "source_model": "8df871ead8dc46e8836ac6c63ca83a96f4273ed6adffeddfa6ff4c660d72802a",
+      "nominal_voxel_width_m": 0.003,
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Dragon.pcd",
+      "pcd_file": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Dragon.pcd",
+      "pcd_sha256": "049595d9e37951c40a39f1479e065f188dcbfd184d40a68ce1b423a8b22faf66"
+    },
+    {
+      "name": "Armadillo",
+      "english": "Armadillo",
+      "input_path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Armadillo.pcd",
+      "sha256": "664c07f59435433b5f4b47b8400157ca99a61845f51417e8179b83989eb39aad",
+      "input_sha256": "664c07f59435433b5f4b47b8400157ca99a61845f51417e8179b83989eb39aad",
+      "point_count": 1018345,
+      "bbox_min": [
+        -0.8391673564910889,
+        -0.7167076468467712,
+        -0.7626433372497559
+      ],
+      "bbox_max": [
+        0.839156448841095,
+        1.2830638885498047,
+        0.7626655101776123
+      ],
+      "closed_bounds_m": [
+        [
+          -0.8391673564910889,
+          -0.7167076468467712,
+          -0.7626433372497559
+        ],
+        [
+          0.839156448841095,
+          1.2830638885498047,
+          0.7626655101776123
+        ]
+      ],
+      "reference_volume_m3": 0.5494364566772236,
+      "reference_status": "accepted_closed_connected_orientable_non_self_intersecting_reference_mesh",
+      "signed_mesh_volume_diagnostic_m3": 0.5494364566772236,
+      "source_model": "575531b6f1b689bdbde831e9164d61baa4364af0afb5a73e97b8ea98a64bb576",
+      "nominal_voxel_width_m": 0.003,
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Armadillo.pcd",
+      "pcd_file": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\Armadillo.pcd",
+      "pcd_sha256": "664c07f59435433b5f4b47b8400157ca99a61845f51417e8179b83989eb39aad"
+    },
+    {
+      "name": "lucy",
+      "english": "lucy",
+      "input_path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\lucy.pcd",
+      "sha256": "4a04b381a900d72dd06b335c38b3b2344d59e920bbf557a62d1ead05184b632f",
+      "input_sha256": "4a04b381a900d72dd06b335c38b3b2344d59e920bbf557a62d1ead05184b632f",
+      "point_count": 604241,
+      "bbox_min": [
+        0.2828430235385895,
+        -0.48638325929641724,
+        -0.7587653398513794
+      ],
+      "bbox_max": [
+        1.4471625089645386,
+        0.18193319439888,
+        1.2408974170684814
+      ],
+      "closed_bounds_m": [
+        [
+          0.2828430235385895,
+          -0.48638325929641724,
+          -0.7587653398513794
+        ],
+        [
+          1.4471625089645386,
+          0.18193319439888,
+          1.2408974170684814
+        ]
+      ],
+      "reference_volume_m3": null,
+      "reference_status": "invalid_as_closed_volume_reference",
+      "signed_mesh_volume_diagnostic_m3": 0.1604572575172815,
+      "source_model": "9b0d4c23b796982485b7bd1208f068c1cd38a1c575caf5816c6ed7c03ea85f69",
+      "nominal_voxel_width_m": 0.003,
+      "path": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\lucy.pcd",
+      "pcd_file": "E:\\实测点云\\Stanford 3D Scanning Repository\\归一化点云\\lucy.pcd",
+      "pcd_sha256": "4a04b381a900d72dd06b335c38b3b2344d59e920bbf557a62d1ead05184b632f"
+    }
+  ],
+  "runtime": "D:\\stanford19_runtime",
+  "poisson_exe": "D:\\stanford19_runtime\\poisson_batch.exe"
+}

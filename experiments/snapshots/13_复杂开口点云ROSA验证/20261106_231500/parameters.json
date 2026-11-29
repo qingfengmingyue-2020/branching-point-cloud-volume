@@ -1,0 +1,27 @@
+{
+  "rosa": {
+    "input_voxel_m": 0.05,
+    "cap_points": 3500,
+    "normal_radius_m": 0.1,
+    "normal_max_nn": 30,
+    "orient_k": 20,
+    "radius_mah": 0.1,
+    "th_mah": 0.01,
+    "numiter_drosa": 10,
+    "numiter_dcrosa": 2,
+    "delta": 0.03,
+    "k_kNN": 6,
+    "sample_radius": 0.1,
+    "alpha_recenter": 0.5,
+    "downstream": "degree!=2 nodes; degree-2 paths; 0.01 m polyline sample; nearest branch; <6 point branches merged"
+  },
+  "volume": {
+    "THICKNESS": 0.02,
+    "D_SHORT": 0.005,
+    "TOP_BAND_WIDTH": 0.01,
+    "AREA_METHOD": "component_radial_fit",
+    "GUARD_OPEN_COMPONENTS": true,
+    "ENABLE_SURFACE_CLOSURE_GATE": false,
+    "OPEN_VIEWER": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "copied_files": 140,
+  "point_cloud_files": 99,
+  "bytes": 1845208882,
+  "all_copies_sha256_verified": true,
+  "third_party_point_clouds_redistributed": false,
+  "originals_modified": false,
+  "english_names": true,
+  "renamed_files": 119,
+  "hashes_verified_after_rename": 140,
+  "filename_mapping": "filename_mapping.csv"
+}

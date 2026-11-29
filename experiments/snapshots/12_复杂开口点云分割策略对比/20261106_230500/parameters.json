@@ -1,0 +1,35 @@
+{
+  "shared": {
+    "THICKNESS": 0.02,
+    "D_SHORT": 0.005,
+    "TOP_BAND_WIDTH": 0.01,
+    "AREA_METHOD": "component_radial_fit",
+    "GUARD_OPEN_COMPONENTS": true,
+    "ENABLE_SURFACE_CLOSURE_GATE": false,
+    "OPEN_VIEWER": false
+  },
+  "lbc": {
+    "input_voxel_m": 0.05,
+    "init_contraction": 1.0,
+    "init_attraction": 0.5,
+    "max_contraction": 2048,
+    "max_attraction": 1024,
+    "termination_ratio": 0.003,
+    "max_iteration_steps": 20,
+    "down_sample": -1,
+    "filter_nb_neighbors": 20,
+    "filter_std_ratio": 2.0,
+    "laplacian_n_neighbors": 30,
+    "mst_k_neighbours": 15,
+    "min_part_points": 6
+  },
+  "lccp": {
+    "voxel": 0.02,
+    "seed": 0.1,
+    "normal_radius": 0.03,
+    "min_size": 100,
+    "concavity_deg": 10,
+    "k_factor": 1,
+    "color_importance": 0.0
+  }
+}

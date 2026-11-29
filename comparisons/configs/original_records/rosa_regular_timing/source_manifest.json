@@ -1,0 +1,12 @@
+{
+  "rosa": {
+    "repo": "https://github.com/taiya/rosa",
+    "commit": "48d8283c2e217f741eee3b9894e2512d90d4a817",
+    "recenter_sha256": "31906c375fcadc90db43d41fa0a99bae9796eeb4b99c129feb798d97bef2d784"
+  },
+  "program": {
+    "path": "code/program_v5_closure.py",
+    "sha256": "eb3ab4bdf675cd5874fe04381477be4ff9eb60810bbfc7eea1d3dfb76e09e470"
+  },
+  "old_source": "E:\\论文实验\\09_分割策略统一对比\\20261106_181800\\rosa_run_results.csv"
+}
